@@ -5,6 +5,7 @@ Below is a list of all of the current OBA API services, grouped by the degree of
 ##Deprecation vs Configuration##
 While there is general agreement that the exclusive use of standards-based API's for real-time information is a good goal, it is also recognized by the OBA community that a number of live deployments include the full OBA API, which is being used by a local ecosystem of app developers.  As such, a short/medium-term approach to unifying the OBA codebase across a range of deployments is to make the elements described below as deprecated configurable.  In other words, allow these elements to be removed by configuration actions taken at deploy-time.
 
+**Update 9-9-2013** - There is still open discussion for whether or not real-time data will be removed from the OBA APIs.  The [multi-region initiative](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) has enabled the rapid deployment of the OBA apps to any new city who implements the core OBA server code.  Currently, the mobile apps only support the OBA real-time APIs (not the SIRI APIs), and therefore all apps would need to be updated to the SIRI APIs before the OBA real-time APIs would be deprecated.  Therefore, the below roadmap should be considered speculative until there is further agreement within the OBA community for the next steps forward.
 
 ## OBA API's to Keep Entirely##
 These API's will be kept in their entirety because they have no real-time information and serve purely "Discovery" purposes.
