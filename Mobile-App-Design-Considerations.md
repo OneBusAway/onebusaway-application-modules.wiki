@@ -20,11 +20,7 @@ For the existing OBA mobile apps to work with your OneBusAway server, you must [
 
 The existing iPhone and Android apps both have settings where you can update the OBA server that the app is pointing at.  So, for testing you can download the existing apps from the iPhone App Store or Google Play store and change the URL to point to your server.
 
-**NOTE:** There is currently [an issue](https://github.com/OneBusAway/onebusaway-iphone/issues/7) that affects configuring the OBA iPhone app to point at your OBA server. The current workaround - *DON'T* hide the keyboard after entering the API endpoint for your server in the Settings screen.  Instead, after you've typed in the address for your server, just tap the "More" button in the upper-left corner to go back to the previous screen.  If you hide the keyboard, the app may crash and may not properly save your server API address.
-
 To be clear, the above keys should NOT be used in your own mobile app, these keys are reserved for the exiting OBA native open-source mobile apps listed at the top of this section.
-
-We're currently [working on a way](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) to make the existing mobile apps "regionalized" to support multiple OBA server instances.
 
 ## The Anatomy of OBA-related Transit APIs
 
