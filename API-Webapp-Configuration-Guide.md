@@ -22,7 +22,7 @@ Note that there is currently [an issue](https://github.com/OneBusAway/onebusaway
 
 ### Add a REST API Key in data-sources.xml
 
-Its possible to add an API key directly in your `data-sources.xml` configuration file. Simply add a section like:
+It's possible to add an API key directly in your `data-sources.xml` configuration file. Simply add a section like:
 ~~~
 <bean class="org.onebusaway.users.impl.CreateApiKeyAction">
   <property name="key" value="YOUR_KEY_HERE" />
@@ -76,7 +76,7 @@ This section discusses the process agreed upon by the OBA community for generati
 
 The following rules apply:
 
-1. **Each each app should use a *SINGLE* API key across multiple OBA servers** - For example, if an app uses the key `hf9823h02h02....` to access the OBA REST API in Puget Sound, it will use the same key `hf9823h02h02....` to access the OBA REST API in Tampa.
+1. **Each app should use a *SINGLE* API key across multiple OBA servers** - For example, if an app uses the key `hf9823h02h02....` to access the OBA REST API in Puget Sound, it will use the same key `hf9823h02h02....` to access the OBA REST API in Tampa.
 2. **A key that is used across multiple OBA servers *MUST* be a UUID (e.g., it *MUST* be automatically generated using the "Generate a random key" function on the OBA Admin panel)** - UUIDs are guaranteed to be unique across multiple OBA servers, which will avoid key collisions (i.e., different apps using the same API key).
 
 Here's the process we will use for an existing or new 3rd party app to become "multi-region":
