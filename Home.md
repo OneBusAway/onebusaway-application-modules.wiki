@@ -20,7 +20,7 @@ Watch the [YouTube video](http://www.youtube.com/watch?v=CBctcyE7Am4&feature=pla
 ## Getting Started
 
 There are two options for setting up your own OneBusAway instance:
-* [Quick-Start Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/GTFS-realtime-Quick-Start) - We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway.
+* [Quick-Start Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Quickstart-Guide) - We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway.
 * [Developer Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - If you want to get your hands dirty with code, this guide will help you get a OneBusAway instance set up using the source-code and Eclipse.
 
 ## Status
