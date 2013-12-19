@@ -298,7 +298,7 @@ Now, you can set set up a new "Run Configuration" in Eclipse:
   4. On the "Main" tab, in the "Project:" field enter `onebusaway-webapp` and in the "Main class:" field enter `org.onebusaway.presentation.impl.CopyCompiledGwtResourcesMain`.
   5. On the "Arguments:" tab, in the "Program Arguments:" field enter the full path to your deployed webapp, which you found earlier (e.g., `D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp`)
 
-Click "Apply", and then "Run".  In the console window, you should see the helper application copying the GWT output to the deployed onebusaway-webapp location.  **Make sure you wait for the copy to full complete (it will say `<terminated>` at the top of the console window in Eclipse when its done) before exporting a WAR file, otherwise you may end up with a partially complete web app!**
+Click "Apply", and then "Run".  In the console window, you should see the helper application copying the GWT output to the deployed onebusaway-webapp location.  Make sure you wait for the copy to **fully complete** (it will say `<terminated>` at the top of the console window in Eclipse when its done) before exporting a WAR file, otherwise you may end up with a partially complete web app!**
 
 #### Important General OBA & GWT notes
 * If you edit any of the GWT content, or clean the onebusaway-webapp project, you'll need to run both the mvn command as well as the helper copy app to regenerate and update the output in the server deploy directory.
