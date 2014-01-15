@@ -304,7 +304,7 @@ Click "Apply", and then "Run".  In the console window, you should see the helper
 * If you edit any of the GWT content, or clean the onebusaway-webapp project, you'll need to run both the mvn command as well as the helper copy app to regenerate and update the output in the server deploy directory.
 * Check out the [Webapp Config. Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Webapp-Configuration-Guide) which includes more info on developing and debugging with OBA and GWT.  
 
-## Running Tomcat
+## Running the OBA apps in a web server
 
 Hopefully you've now got a Tomcat instance called `onebusaway` that includes the following three webapp modules:
 
@@ -312,7 +312,9 @@ Hopefully you've now got a Tomcat instance called `onebusaway` that includes the
   * `onebusaway-api-webapp`
   * `onebusaway-webapp`
 
-To test the main webapp (i.e., `onebusaway-webapp`), start up the Tomcat instance within Eclispe and use your favorite Internet browser to visit:
+**Note** - If you're not using Tomcat, note that there are some [known issues](https://groups.google.com/forum/#!topic/onebusaway-developers/PhL01aGUu0M) with running on Jetty or WebSphere on Java 7.
+
+To test the main webapp (i.e., `onebusaway-webapp`), start up the Tomcat instance within Eclipse and use your favorite Internet browser to visit:
 
     http://localhost:8080/onebusaway-webapp/
 
