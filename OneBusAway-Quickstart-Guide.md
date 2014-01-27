@@ -4,7 +4,9 @@ In this tutorial, we'll show you how you can be up and running in five minutes w
 
 ## Installing Java
 
-You must have Java installed to use OBA.  We recommend [Java SE JDK 1.7 (i.e., Java 7)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+You must have Java installed to use OBA.  We recommend [Java SE JDK 1.7 (i.e., Java 7)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  
+
+(NOTE: OBA 1.1.12-SNAPSHOT, the latest version linked to below, is compatible with both Java 6 and 7, while OBA 1.1.11 and earlier are only compatible with Java 6)
 
 ## Downloading Files You'll Need
 
