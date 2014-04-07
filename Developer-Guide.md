@@ -329,6 +329,14 @@ http://localhost:8080/onebusaway-api-webapp/api/where/agencies-with-coverage.xml
 
 You should see a list of the supported agencies (based on the GTFS data you used to build the bundle) in XML format.
 
+## Deploying the OBA apps in a production web server (Windows only)
+* As mentioned above https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#setting-up-the-webapps. You need at least `onebusaway-transit-data-federation-webapp` and `onebusaway-webapp` or `onebusaway-api-webapp`. 
+* So go to your Eclipse workspace and copy the 2 .war files - I use Windows explorer to navigate, for example here on my machine and Eclipse environment: C:\Program2\onebusaway-application-modules\onebusaway-webapp\target\onebusaway-webapp.war and C:\Program2\onebusaway-application-modules\onebusaway-transit-data-federation-webapp\target\onebusaway-transit-data-federation-webapp.war.
+* Copy/deploy these 2 war files to your tomcat web application server (I use tomcat 7). Do not start tomcat YET. 
+* You need to copy data bundle (You created them in this step https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#in-eclipse). Copy the data bundle on server (this is for embedded HSQLDB) to the exact same path as in the development, if the path and folder is not existing on the server create them. My paths look like this: C:\Program2\gtfs\bundle, C:\Program2\gtfs\bundle_api, C:\Program2\gtfs\bundle_fed, C:\Program2\gtfs\bundle_webapp
+* Now you can start tomcat and allow it time to load. Then try out these links mine look like this: http://10.7.1.13:8080/onebusaway-webapp/where/sign/stop.action?id=Calgary+Transit_5697 or http://10.7.1.13:8080/onebusaway-webapp/where/standard/
+* If you run into issues, I think it is mostly because of memory issues with tomcat or Java environment. I use Tomcat 7.0.47 and Java JDK 7.0.45. To set you tomcat memory  OPTIONS you can look on line here http://stackoverflow.com/questions/17147117/in-which-file-tomcat-java-memory-options-are-saved or Java environment and OPTIONS try this link http://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7. Or post your question here for help https://groups.google.com/forum/#!forum/onebusaway-developers.
+
 ## What's Next?
 
 Add real-time data:
