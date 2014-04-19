@@ -329,7 +329,7 @@ http://localhost:8080/onebusaway-api-webapp/api/where/agencies-with-coverage.xml
 
 You should see a list of the supported agencies (based on the GTFS data you used to build the bundle) in XML format.
 
-## Deploying the OBA apps in a web server (Windows)
+## Deploying the OBA apps in TOMCAT web server (Windows)
 * As mentioned above https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#setting-up-the-webapps. You need at least `onebusaway-transit-data-federation-webapp` and `onebusaway-webapp` or `onebusaway-api-webapp`. 
 * So go to your Eclipse workspace and copy the 2 .war files - I use Windows explorer to navigate, for example here on my machine and Eclipse environment: `C:\Program2\onebusaway-application-modules\onebusaway-webapp\target\onebusaway-webapp.war` and `C:\Program2\onebusaway-application-modules\onebusaway-transit-data-federation-webapp\target\onebusaway-transit-data-federation-webapp.war`.
 * Copy/deploy these 2 war files to your tomcat web application server (I use tomcat 7). Do not start tomcat YET. 
@@ -337,7 +337,7 @@ You should see a list of the supported agencies (based on the GTFS data you used
 * Now you can start tomcat and allow it time to load. Then try out these links mine look like this: `http://10.17.10.10:8080/onebusaway-webapp/where/sign/stop.action?id=Calgary+Transit_5697` or `http://10.17.10.10:8080/onebusaway-webapp/where/standard/`
 * If you run into issues check your tomcat log files mine is here `C:\Program2\apache-tomcat-7.0.47\logs`, I think it is mostly because of memory issues with tomcat or Java environment variables/version and JAVA OPTIONS. I use Tomcat 7.0.47 and Java JDK 7.0.45. To set you tomcat memory  OPTIONS you can look on line here http://stackoverflow.com/questions/17147117/in-which-file-tomcat-java-memory-options-are-saved or Java environment and OPTIONS try this link http://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7. Or post your question here for help https://groups.google.com/forum/#!forum/onebusaway-developers.
 
-## Deploying the OBA apps in a web server (Linux)
+## Deploying the OBA apps in TOMCAT web server (Linux)
 
 - Assuming you have successfully build and run and deploy on Windows machine with tomcat as web server and you now want to deploy your .war files to Linux server with tomcat as web server.
 - I have only worked with 2 basic web version .wars files - one is `onebusaway-webapp.war` the other is `onebusaway-transit-data-federation-webapp.war` (both required for a basic web application of oba)
