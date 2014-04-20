@@ -57,8 +57,8 @@ To run the application suite:
 ~~~
 java -jar onebusaway-quickstart-assembly.war \
  -webapp \
- -gtfsRealtimeAlertsUrl=http://www.bart.gov/dev/gtrtfs/alerts.aspx \
- -gtfsRealtimeTripUpdatesUrl=http://www.bart.gov/dev/gtrtfs/tripupdate.aspx \
+ -gtfsRealtimeAlertsUrl=http://api.bart.gov/gtfsrt/alerts.aspx \
+ -gtfsRealtimeTripUpdatesUrl=http://api.bart.gov/gtfsrt/tripupdate.aspx \
  path/to/created-transit-bundle
 ~~~
 
