@@ -1,6 +1,20 @@
 ### Deploying the OBA apps in Tomcat web server (Linux)
 
-The scenario goes like this:
+**Assumptions:**
+Build dependencies have been met including the following libraries:
+- Tomcat6
+- OpenJdk6
+- git
+- Maven3
+- MySql5.x
+
+On Ubuntu 12.04 LTS, this can be accomplished via:
+```
+    user@ubuntu:~$ sudo apt-get install tomcat6 git openjdk-6-jdk mysql-server
+```
+And then retrieving and installing apache-maven-3.0.x.tar.gz
+
+The procedure goes like this:
 
 - Download the source
 
@@ -27,14 +41,15 @@ The scenario goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ sudo su -
     root@ubuntu:/root$ cd /var/lib/tomcat6/webapps && mkdir ROOT && cd ROOT && jar xvf ../ROOT.war
 ```
-
+- **Please ensure your data-sources.xml references a valid bundle on disk!**
 - Copy your data-sources.xml in to /var/lib/tomcatX/webapps/WEB-INF/classes/
 
 - Change the default tomcat java settings in /etc/default/tomcatX to something like (go bigger if necessary)
 `JAVA_OPTS="-Xmx2G -XX:MaxPermSize=512m -Djava.awt.headless=true"`
 
 - Configure Xwiki
-**TODO**
+
+    **TODO**
 
 - Create a MySql database (notice we are no longer root)
 
