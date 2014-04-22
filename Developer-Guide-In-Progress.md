@@ -12,7 +12,7 @@ On Ubuntu 12.04 LTS, this can be accomplished via:
 ```
     user@ubuntu:~$ sudo apt-get install tomcat6 git openjdk-6-jdk mysql-server
 ```
-And then retrieving and installing apache-maven-3.0.x.tar.gz
+And then retrieving and installing apache-maven-3.0.x.tar.gz (http://maven.apache.org/download.cgi)
 
 The procedure goes like this:
 
