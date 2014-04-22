@@ -42,6 +42,11 @@ The procedure goes like this:
     root@ubuntu:/root$ cd /var/lib/tomcat6/webapps && mkdir ROOT && cd ROOT && jar xvf ../ROOT.war
 ```
 - **Please ensure your data-sources.xml references a valid bundle on disk!**
+- **Then makes sure tomcat can read this directory, and that ServiceAlerts.xml is writeable!**
+```
+    root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir>
+    root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml
+```
 - Copy your data-sources.xml in to /var/lib/tomcatX/webapps/WEB-INF/classes/
 
 - Change the default tomcat java settings in /etc/default/tomcatX to something like (go bigger if necessary)
