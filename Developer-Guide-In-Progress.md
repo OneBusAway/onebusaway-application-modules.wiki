@@ -23,7 +23,7 @@ The procedure goes like this:
     user@ubuntu:~src$ cd onebusaway-application-modules
 ```
 
-- Build it
+- Build it (it takes a some time to finish)
 
 ```
     user@ubuntu:~src/onebusaway-application-modules$ mvn clean install
