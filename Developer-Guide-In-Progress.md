@@ -16,7 +16,7 @@ And then retrieving and installing apache-maven-3.0.x.tar.gz
 
 The procedure goes like this:
 
-- Download the source
+- Download the source: (if you are first time using "git clone to github" from your linux box you may need to set up SSH Keys, follow this: https://help.github.com/articles/generating-ssh-keys#platform-linux. if not you will get this error: "The authenticity of host 'github.com (192.30.252.130)' can't be established.")
 
 ```
     user@ubuntu:~/src$ git clone git@github.com:OneBusAway/onebusaway-application-modules.git
