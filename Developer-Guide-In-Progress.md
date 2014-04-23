@@ -120,7 +120,7 @@ The procedure goes like this:
     root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir> (mine as above is: /Program2/gtfs/bundle_webapp/org_onebusaway_transit_data")
     root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/Program2/gtfs/bundle_webapp/ServiceAlerts.xml")
 ```
-(If you are not sure what <bundleDir> is follow this to create them: https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
+(If you are not sure what < bundleDir > is follow this to create them: https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
 
 - Now copy your data-sources.xml you created and saved on desktop above in to /var/lib/tomcatX/webapps/WEB-INF/classes/
 
