@@ -163,7 +163,7 @@ OneBusAway can work with any database that supports JDBC.  See the next section 
     user@ubuntu:~src$ sudo less /var/log/tomcatX/catalina.out
 ```
 
-### Below are one developer attempts to successfully deploy straight from Windows to Linux
+### Below is one other example of a developer attempts to successfully deploy straight from Windows to Linux (Optional)
 
 - Assuming you have successfully built and run and deployed (2 basic web version .wars files - one is `onebusaway-webapp.war` the other is `onebusaway-transit-data-federation-webapp.war`) on Windows machine with tomcat6/7 as web server and you now want to deploy your .war files to Linux server with tomcat6/7 as web server.
 
