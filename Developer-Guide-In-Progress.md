@@ -35,7 +35,7 @@ The procedure goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ sudo cp onebusaway-combined-webapp/target/onebusaway-combined-webapp-1.x.x-full.war /var/lib/tomcat6/webapps/ROOT.war
 ```
 
-- Explode the war file to add data-sources.xml
+- Explode the war file to add data-sources.xml (example: /var/lib/tomcat6/webapps/ROOT/WEB-INF/data-sources.xml)
 
 ```
     user@ubuntu:~src/onebusaway-application-modules$ sudo su -
@@ -143,6 +143,7 @@ OneBusAway can work with any database that supports JDBC.  See the next section 
 ```
 
 - Please consider creating an xwiki user, and a onebusaway user, and granting them privileges here
+
 - Ensure the db connection information is in the above data-sources.xml and that the mysql connector jdbc jar is in the lib directory of tomcat
 
 ### hsql database
