@@ -6,7 +6,7 @@ Build dependencies have been met including the following libraries:
 - OpenJdk6
 - git
 - Maven3
-- MySql5.x
+- MySql5.x or hsqldb
 
 On Ubuntu 12.04 LTS, this can be accomplished via:
 ```
@@ -122,7 +122,7 @@ The procedure goes like this:
 ```
 (If you are not sure what < bundleDir > is follow this to create them: https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
 
-- Now copy your data-sources.xml you created and saved on desktop above in to /var/lib/tomcatX/webapps/WEB-INF/classes/
+- Now copy your data-sources.xml you created and saved on desktop above in to /var/lib/tomcatX/webapps/ROOT/WEB-INF/classes/
 
 - Change the default tomcat java settings in /etc/default/tomcatX to something like (go bigger if necessary)
 `JAVA_OPTS="-Xmx2G -XX:MaxPermSize=512m -Djava.awt.headless=true"`
@@ -131,6 +131,8 @@ The procedure goes like this:
 
     **There are 2 ways Please follow**  https://github.com/OneBusAway/onebusaway/wiki/Wiki-Integration
 
+### MySql Database
+OneBusAway can work with any database that supports JDBC.  See the next section below for Hsql instructions
 - Create a MySql database (notice we are no longer root)
 
 ```
@@ -142,6 +144,10 @@ The procedure goes like this:
 
 - Please consider creating an xwiki user, and a onebusaway user, and granting them privileges here
 - Ensure the db connection information is in the above data-sources.xml and that the mysql connector jdbc jar is in the lib directory of tomcat
+
+### hsql database
+**TODO**
+
 - Start up tomcat
 
 ```
