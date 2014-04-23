@@ -129,7 +129,7 @@ The procedure goes like this:
 
 - Configure Xwiki
 
-    **TODO**
+    **There are 2 ways Please follow**  https://github.com/OneBusAway/onebusaway/wiki/Wiki-Integration
 
 - Create a MySql database (notice we are no longer root)
 
