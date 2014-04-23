@@ -120,7 +120,7 @@ The procedure goes like this:
     root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir>
     root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml
 ```
-- Copy your data-sources.xml in to /var/lib/tomcatX/webapps/WEB-INF/classes/
+- Now copy your data-sources.xml you created and saved on desktop above in to /var/lib/tomcatX/webapps/WEB-INF/classes/
 
 - Change the default tomcat java settings in /etc/default/tomcatX to something like (go bigger if necessary)
 `JAVA_OPTS="-Xmx2G -XX:MaxPermSize=512m -Djava.awt.headless=true"`
