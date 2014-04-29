@@ -121,7 +121,7 @@ Here is an example file to get you started:
 
     </beans>
 
-Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\oba\bundle_fed", the dataSource url value would read `jdbc:hsqldb:file:/oba/bundle_fed/org_onebusaway_database` and the bundlePath prop key would be `/OneBusAway/bundle`.  Remember that if you're using the embedded HSQLDB, you can only have one webapp per bundle directory.
+Be sure to change path/to/your/transit_data_bundle to the path to your transit bundle on your computer.  For example, if the bundle is in "C:\oba\bundle_fed", the dataSource url value would read `jdbc:hsqldb:file:/oba/bundle_fed/org_onebusaway_database` and the bundlePath prop key would be `/oba/bundle` (this is the original bundle that you created with onebusaway-transit-data-federation-builder module).  Remember that if you're using the embedded HSQLDB, you can only have one webapp per bundle directory.
 
 ## Configuring onebusaway-api-webapp
 
