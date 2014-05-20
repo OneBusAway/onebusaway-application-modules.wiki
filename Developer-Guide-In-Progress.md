@@ -35,7 +35,7 @@ The procedure goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ sudo cp onebusaway-combined-webapp/target/onebusaway-combined-webapp-1.x.x-full.war /var/lib/tomcat6/webapps/ROOT.war
 ```
 
-- Explode the war file to add data-sources.xml (example: /var/lib/tomcat6/webapps/ROOT/WEB-INF/data-sources.xml)
+- The following command will explode the war file to add data-sources.xml (example: /var/lib/tomcat6/webapps/ROOT/WEB-INF/data-sources.xml). Remove your .../tomcat6/webapps/ROOT dir if it exists.
 
 ```
     user@ubuntu:~src/onebusaway-application-modules$ sudo su -
