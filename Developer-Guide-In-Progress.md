@@ -41,7 +41,7 @@ The procedure goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ sudo su -
     root@ubuntu:/root$ cd /var/lib/tomcat6/webapps && mkdir ROOT && cd ROOT && jar xvf ../ROOT.war
 ```
-- Add data-sources.xml and **be sure it references a valid bundle on disk!** Here is an example data-sources.xml given below where my bundles are kept in parent directory "/Program2/gtfs/< bundleDir >". (Go ahead create it and keep it on desktop for now). Here is my basic working example:
+- Add data-sources.xml and **be sure it references a valid bundle on disk!** Here is an example data-sources.xml given below where my bundles are kept in parent directory "/home/dung/src3/gtfs-data/bundle". (Go ahead create it and keep it on desktop for now). Here is my basic working example:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -63,8 +63,8 @@ The procedure goes like this:
 ``` 
 - **Then makes sure tomcat can read this directory, and that ServiceAlerts.xml is writeable!**
 ```
-    root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir> (mine as above is: /Program2/gtfs/bundle_webapp/org_onebusaway_transit_data")
-    root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/Program2/gtfs/bundle_webapp/ServiceAlerts.xml")
+    root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir> (mine as above is: /home/dung/src3/gtfs-data/bundle/org_onebusaway_transit_data")
+    root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/home/dung/src3/gtfs-data/bundle/ServiceAlerts.xml")
 ```
 (If you are not sure what < bundleDir > is follow this to create them: https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
 
