@@ -35,13 +35,12 @@ The procedure goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ sudo cp onebusaway-combined-webapp/target/onebusaway-combined-webapp-1.x.x-full.war /var/lib/tomcat6/webapps/ROOT.war
 ```
 
-- The following command will explode the war file to add data-sources.xml (example: /var/lib/tomcat6/webapps/ROOT/WEB-INF/data-sources.xml). Remove your .../tomcat6/webapps/ROOT dir if it exists.
-
+- The following command will create ROOT dir in webapps dir and explode the war file.
 ```
     user@ubuntu:~src/onebusaway-application-modules$ sudo su -
     root@ubuntu:/root$ cd /var/lib/tomcat6/webapps && mkdir ROOT && cd ROOT && jar xvf ../ROOT.war
 ```
-- Add data-sources.xml and **be sure it references a valid bundle on disk!** Here is an example data-sources.xml given below where my bundles are kept in parent directory "/home/dung/src3/gtfs-data/bundle". (Go ahead create it and keep it on desktop for now). Here is my basic working example:
+- Add data-sources.xml to /var/lib/tomcat6/webapps/ROOT/WEB-INF/classes and **be sure it references a valid bundle on disk!** Here is an example data-sources.xml given below where my bundles are kept in parent directory "/home/dung/src3/gtfs-data/bundle". (taken from section "Configuring the Combined Webapp" http://developer.onebusaway.org/modules/onebusaway-application-modules/1.0.1/guides/installation-guide.html). And Here is my basic working example:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
