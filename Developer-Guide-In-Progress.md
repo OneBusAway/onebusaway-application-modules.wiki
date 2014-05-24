@@ -74,8 +74,9 @@ The procedure goes like this:
 
     **There are 2 ways Please follow**  https://github.com/OneBusAway/onebusaway/wiki/Wiki-Integration
 
-### MySql/postgres Database (optional - OBA also uses the database to cache data, store user info, API keys, etc, so to set it up to use MySQL for this, you’d include something like this: https://groups.google.com/forum/#!topic/onebusaway-developers/aBYCzSRaqvo)
-OneBusAway can work with any database that supports JDBC.  See the next section below for Hsql instructions
+### MySql/postgres Databases
+*(optional - OBA also uses the database to cache data, store user info, API keys, etc, so to set it up to use MySQL for this, you’d include something like this: https://groups.google.com/forum/#!topic/onebusaway-developers/aBYCzSRaqvo)
+*OneBusAway can work with any database that supports JDBC.  See the next section below for Hsql instructions
 - Create a MySql database (notice we are no longer root)
 
 ```
@@ -90,6 +91,7 @@ OneBusAway can work with any database that supports JDBC.  See the next section 
 - Ensure the db connection information is in the above data-sources.xml and that the mysql connector jdbc jar is in the lib directory of tomcat
 
 ### hsql database
+*(I am not sure if this is required.)
 
 - Please refer to https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle OR https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide . Note that the oba module you need to build bundles is `onebusaway-transit-data-federation-builder`. In case you are not sure where or what, restart here https://github.com/OneBusAway/onebusaway/wiki/Importing-source-code-into-Eclipse then continue here https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle and post questions here https://groups.google.com/forum/#!forum/onebusaway-developers
 
