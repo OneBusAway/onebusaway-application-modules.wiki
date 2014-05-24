@@ -76,6 +76,7 @@ The procedure goes like this:
 
 ### MySql/postgres Databases
 *(optional - OBA also uses the database to cache data, store user info, API keys, etc, so to set it up to use MySQL for this, you’d include something like this: https://groups.google.com/forum/#!topic/onebusaway-developers/aBYCzSRaqvo)
+
 *OneBusAway can work with any database that supports JDBC.  See the next section below for Hsql instructions
 - Create a MySql database (notice we are no longer root)
 
