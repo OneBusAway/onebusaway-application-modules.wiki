@@ -30,14 +30,16 @@ You can find the latest releases here:
 * [Latest Stable Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/)
 * [Latest Development Release](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/)
 
-## Demos
+## Deployments
 
 OneBusAway is used in a number of places:
 
-* http://onebusaway.org - the original Seattle-area deployment that started it all
+* http://pugetsound.onebusaway.org - the original Seattle-area deployment that started it all
+* http://tampa.onebusaway.org - a deployment in Tampa, Florida
+* http://atlanta.onebusaway.org - a deployment in Atlanta, Georgia
 * http://bustime.mta.info - real-time info for NYC MTA buses
 
-Check out the full list on the [OneBusAway Deployments page](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments).
+Check out the full list on the [OneBusAway Deployments page](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments).  Check out the main project page at http://onebusaway.org.
 
 ## Download
 
