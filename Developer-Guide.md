@@ -18,10 +18,12 @@ The application suite is actually a series of Java webapps.  For general instruc
 
 1. A transit data webapp: it should include the `onebusaway-transit-data-federation-webapp` module
 2. A user-interface webapp: it can include any of the user-interface webapps:
-  * `onebusaway-webapp`
-  * `onebusaway-api-webapp`
-  * `onebusaway-sms-webapp`
-  * `onebusaway-phone-webapp`
+  * `onebusaway-webapp` - the [OBA website homepage](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web)
+  * `onebusaway-api-webapp` - the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)
+  * `onebusaway-sms-webapp` - the [text-messaging interface](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS)
+  * `onebusaway-phone-webapp` - the [interactive voice response (IVR) for old-school-phone-calls interface](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS)
+
+We suggest you start simple by just deploying the transit data webapp, onebusaway-api-webapp, and onebusaway-webapp, which are detailed in later steps.  If you have problems (likely with Google Web Toolkit, required by the onebusaway-webapp), remove the onebusaway-webapp, and try again with just the transit data webapp and the REST API.
 
 ## Building a Transit Data Bundle
 
