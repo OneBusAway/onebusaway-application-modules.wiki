@@ -18,11 +18,17 @@ $$$ Example:
 - I open my ~/.bashrc and paste this code at the end of the file (make sure they are valid values on yours.)
 
 JAVA_OPTS="-Djava.awt.headless=true -Xss8120M -XX:MaxPermSize=9560m"
+
 JRE_HOME=/usr/lib/jvm/java-1.6.0-openjdk/jre
+
 export M2_HOME=/usr/local/apache-maven/apache-maven-3.0.5
+
 export M2=$M2_HOME/bin
+
 export MAVEN_OPTS="-Xms1256m -Xmx1512m"
+
 export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk
+
 export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
 
 $$$
