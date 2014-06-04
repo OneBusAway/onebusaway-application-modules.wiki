@@ -24,6 +24,7 @@ export M2=$M2_HOME/bin
 export MAVEN_OPTS="-Xms1256m -Xmx1512m"
 export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk
 export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
+
 $$$
 
 The procedure goes like this:
