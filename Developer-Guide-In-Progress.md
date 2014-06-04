@@ -40,6 +40,8 @@ With the ENV in place. The procedure goes like this:
 ```
     user@ubuntu:~/src$ git clone git@github.com:OneBusAway/onebusaway-application-modules.git
     user@ubuntu:~src$ cd onebusaway-application-modules
+    user@ubuntu:~src$ git tag -l
+    user@ubuntu:~src$ git checkout tags/onebusaway-application-modules-1.1.11
 ```
 
 - Build it (it takes a some time to finish)
