@@ -78,7 +78,7 @@ With the ENV in place. The procedure goes like this:
         <property name="order" value="-2" />
         <property name="properties">
             <props>
-                <prop key="bundlePath">/home/dung/src3/gtfs-data/bundle</prop>
+                <prop key="bundlePath">/home/dung/src/gtfs-data/bundle</prop>
             </props>
         </property>
     </bean>
