@@ -47,7 +47,7 @@ With the ENV in place. The procedure goes like this:
     user@ubuntu:~src$ git checkout tags/onebusaway-application-modules-1.1.11
 ```
 
-- Build it (it takes a some time to finish, mvn/maven will look at the configuration xml file and go to work for you.)
+- Build it (it takes a some time to finish, mvn/maven will look at the configuration pom file and go to work for you.)
 
 ```
     user@ubuntu:~src/onebusaway-application-modules$ mvn clean install
