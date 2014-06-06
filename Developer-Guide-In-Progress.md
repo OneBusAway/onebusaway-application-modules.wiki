@@ -82,7 +82,7 @@ export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
     root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir> (mine as above is: /home/dung/src/gtfs-data/bundle/org_onebusaway_transit_data")
     root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/home/dung/src/gtfs-data/bundle/ServiceAlerts.xml")
 ```
-(If you are not sure what < bundleDir > is follow this to create them: https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
+(If you are not sure what < bundleDir > is follow this to create them): https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
 
 - Change the default tomcat java settings in /etc/default/tomcatX to something like (go bigger if necessary)
 `JAVA_OPTS="-Xmx2G -XX:MaxPermSize=512m -Djava.awt.headless=true"`
