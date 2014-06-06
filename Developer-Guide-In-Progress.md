@@ -53,7 +53,7 @@ With the ENV in place. The procedure goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ mvn clean install
 ```
 
-- Deploy it
+- Deploy it (stop tomcat first before you deploy)
 
 ```
     user@ubuntu:~src/onebusaway-application-modules$ sudo cp onebusaway-combined-webapp/target/onebusaway-combined-webapp-1.x.x-full.war /var/lib/tomcat6/webapps/ROOT.war
