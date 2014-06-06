@@ -40,7 +40,9 @@ With the ENV in place. The procedure goes like this:
 ```
     user@ubuntu:~/src$ git clone git@github.com:OneBusAway/onebusaway-application-modules.git
     user@ubuntu:~src$ cd onebusaway-application-modules
-*You only need the following 2 commands if you want version 1.1.11. Default is 1.1.12 snap-shot (both works)
+```
+* You only need the following 2 commands if you want version 1.1.11. Default is 1.1.12 snap-shot (both works)
+```
     user@ubuntu:~src$ git tag -l
     user@ubuntu:~src$ git checkout tags/onebusaway-application-modules-1.1.11
 ```
