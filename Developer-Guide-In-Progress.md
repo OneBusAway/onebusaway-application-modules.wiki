@@ -14,30 +14,23 @@ On Ubuntu 12.04 LTS, this can be accomplished via:
 ```
 And then retrieving and installing apache-maven-3.0.x.tar.gz (http://maven.apache.org/download.cgi - installation instruction under: Unix-based Operating Systems Linux, Solaris and Mac OS X)
 
-$$$ Example:
+**Example:**
+
 - I open my ~/.bashrc and paste this code at the end of the file (make sure they are valid values on yours.)
-
+```
 JAVA_OPTS="-Djava.awt.headless=true -Xss8120M -XX:MaxPermSize=9560m"
-
 JRE_HOME=/usr/lib/jvm/java-1.6.0-openjdk/jre
-
 export M2_HOME=/usr/local/apache-maven/apache-maven-3.0.5
-
 export M2=$M2_HOME/bin
-
 export MAVEN_OPTS="-Xms1256m -Xmx1512m"
-
 export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk
-
 export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
+```
 
-$$$
-
-With the ENV in place. The procedure goes like this:
+* With the ENV in place. The procedure goes like this:
 
 - Download the source: (if you are first time using "git clone to github" from your linux box you may need to set up SSH Keys, follow this: https://help.github.com/articles/generating-ssh-keys#platform-linux. if not you will get this error: "The authenticity of host 'github.com (1.3.2.1)' can't be established.")
 
-```
     user@ubuntu:~/src$ git clone git@github.com:OneBusAway/onebusaway-application-modules.git
     user@ubuntu:~src$ cd onebusaway-application-modules
 ```
@@ -64,7 +57,7 @@ With the ENV in place. The procedure goes like this:
     user@ubuntu:~src/onebusaway-application-modules$ sudo su -
     root@ubuntu:/root$ cd /var/lib/tomcat6/webapps && mkdir ROOT && cd ROOT && jar xvf ../ROOT.war
 ```
-- Add data-sources.xml to /var/lib/tomcat6/webapps/ROOT/WEB-INF/classes and **be sure it references a valid bundle on disk!** Here is an example data-sources.xml given below where my bundles are kept in parent directory "/home/dung/src3/gtfs-data/bundle". (taken from section "Configuring the Combined Webapp" http://developer.onebusaway.org/modules/onebusaway-application-modules/1.0.1/guides/installation-guide.html). And Here is my basic working example:
+- Add data-sources.xml to /var/lib/tomcat6/webapps/ROOT/WEB-INF/classes and **be sure it references a valid bundle on disk!** Here is an example data-sources.xml given below where my bundles are kept in parent directory "/home/dung/src/gtfs-data/bundle". (taken from section "Configuring the Combined Webapp" http://developer.onebusaway.org/modules/onebusaway-application-modules/1.0.1/guides/installation-guide.html). And Here is my basic working example:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -86,8 +79,8 @@ With the ENV in place. The procedure goes like this:
 ``` 
 - **Then makes sure tomcat can read this directory, and that ServiceAlerts.xml is writeable!**
 ```
-    root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir> (mine as above is: /home/dung/src3/gtfs-data/bundle/org_onebusaway_transit_data")
-    root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/home/dung/src3/gtfs-data/bundle/ServiceAlerts.xml")
+    root@ubuntu:~src$ chown -R tomcat6:tomcat6 <bundleDir> (mine as above is: /home/dung/src/gtfs-data/bundle/org_onebusaway_transit_data")
+    root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/home/dung/src/gtfs-data/bundle/ServiceAlerts.xml")
 ```
 (If you are not sure what < bundleDir > is follow this to create them: https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle
 
