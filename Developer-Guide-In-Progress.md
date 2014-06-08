@@ -83,7 +83,7 @@ export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
     root@ubuntu:~src$ chmod 744 <bundleDir>/ServiceAlerts.xml (/home/dung/src/gtfs-data/bundle/ServiceAlerts.xml")
 ```
 
-- Here is how i created my bundle (I still have error with Java's Stackoverflow - not sure how to fix it. I had to use windows machine to created it instead.)
+- Here is how i created my bundle. Pay close attention to the current directory and classpath switch making sure you have similar locations for the packages to be found (I still have error with Java's Stackoverflow - not sure how to fix it. I had to use windows machine to created it instead.)
 
 * This uses .class file (method 1):
 dungle@CakePHP:~/src/onebusaway-application-modules/onebusaway-transit-data-federation-builder$ java -Xmx8192M -Xms4096M -XX:MaxPermSize=8192M -classpath .:target/* org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain /home/dungle/src/gtfs-data/cal-gtfs-shape.zip /home/dungle/src/gtfs-data/bundle/
