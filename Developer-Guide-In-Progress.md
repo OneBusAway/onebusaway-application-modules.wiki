@@ -40,7 +40,7 @@ export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
     user@ubuntu:~src$ git checkout tags/onebusaway-application-modules-1.1.11
 ```
 
-- Build it (it takes a some time to finish, mvn/maven will look at the configuration pom file and go to work for you.)
+- Build it (it takes a some time to finish, mvn/maven will look at the configuration pom file and go to work for you. If you have issue with "clean" you may want to check directory permission)
 
 ```
     user@ubuntu:~src/onebusaway-application-modules$ mvn clean install
