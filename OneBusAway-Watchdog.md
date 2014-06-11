@@ -21,7 +21,7 @@ Returns:
 }
 ```
 
-Here, the agencyId is what is configured in the transit data bundle (e.g., 1).  The metricValue property contains the response, indicating that for the last update from the realtime feed, we received one tripId that did not match to the bundle.  The metricValue property should only be considered when the response property is populated with SUCCESS.  Should the response not be a SUCCESS,the errorMessage property may be populated with a descriptive reason of the failure.
+Here, the agencyId is what is configured in the transit data bundle (e.g., 1).  The metricValue property contains the response, indicating that for the last update from the realtime feed, we received one tripId that did not match to the bundle.  The metricValue property should only be considered when the response property is populated with SUCCESS.  Should the response not be a SUCCESS, the errorMessage property may be populated with a descriptive reason of the failure.
 
 # Metrics
 Below is a table of webservices that have been implemented.  Adding another metric is trivial, it simply requires extending [MetricResource](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-watchdog-webapp/src/main/java/org/onebusaway/watchdog/api/MetricResource.java).
