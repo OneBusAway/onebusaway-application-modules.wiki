@@ -14,7 +14,7 @@ On Ubuntu 12.04 LTS, this can be accomplished via:
 ```
 And then retrieving and installing apache-maven-3.0.x.tar.gz (http://maven.apache.org/download.cgi - installation instruction under: Unix-based Operating Systems Linux, Solaris and Mac OS X)
 
-**Example:**
+**For user environment variables to run java commands and start tomcat for example:**
 
 - I open my ~/.bashrc and paste this code at the end of the file (make sure they are valid values on yours.)
 ```
