@@ -71,8 +71,8 @@ export PATH=$M2:$JAVA_HOME/bin:JAVA_OPTS:JRE_HOME:$PATH
         <property name="order" value="-2" />
         <property name="properties">
             <props>
-                <!--Do NOT omit this string below "org_onebusaway_transit_data"-->
-                <prop key="bundlePath">/home/dungle/src/gtfs-data/bundle/org_onebusaway_transit_data</prop>
+                <!--I think it is best to make tomcat6 the owner of the directory bundle-->
+                <prop key="bundlePath">/home/dungle/src/gtfs-data/bundle</prop>
             </props>
         </property>
     </bean>
