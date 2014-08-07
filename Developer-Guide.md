@@ -10,7 +10,7 @@ The Git repository for the `onebusaway-application-modules` project is available
 
 For general instructions on importing the source into Eclipse, check out [Importing Souce Code Into Eclipse](https://github.com/OneBusAway/onebusaway/wiki/Importing-Source-Code-Into-Eclipse). 
 
-(NOTE: OBA 1.1.12-SNAPSHOT, the latest version available on the Github `master` branch, is compatible with both Java 6 and 7, while OBA 1.1.11 and earlier are only compatible with Java 6) 
+*(NOTE: OBA 1.1.13 and higher is compatible with both Java 6 and 7, while OBA 1.1.11 and earlier are only compatible with Java 6)*
 
 ## Setting up the Webapps
 
