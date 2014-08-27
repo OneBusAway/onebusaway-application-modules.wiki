@@ -373,3 +373,5 @@ Make your OneBusAway server part of the larger OneBusAway community, including e
 ## Troubleshooting
 
 Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
+
+If you're building on Linux, you may want to check out the [OneBusAway Linux Developer Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide-In-Progress)
