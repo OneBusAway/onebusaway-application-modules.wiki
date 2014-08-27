@@ -1,6 +1,6 @@
 ### Deploying the OBA apps in Tomcat web server (Linux)
 
-The below details are specific to deploying OneBusAway in a Linux environment.  For more complete instructions on deploying OneBusAway (including to a Windows environment), please see the main [Developers Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide).
+*The below details are specific to deploying OneBusAway in a Linux environment.  For more complete instructions on deploying OneBusAway (including to a Windows environment), please see the main [Developers Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide).*
 
 **Assumptions:**
 Build dependencies have been met including the following libraries:
