@@ -170,7 +170,7 @@ Then, just add "onebusaway-webapp" to the end, so you have the full path:
 
     D:\Eclipse_Juno\.metadata\.plugins\org.eclipse.wst.server.core\tmp1\wtpwebapps\onebusaway-webapp
 
-**CRITICAL**: For this to work properly, you must either set the Project to `onebusaway-webapp` in the Eclipse "Run As" dialog, or set the "Working directory" (under Arguments tab) to the absolute path of the `onebusaway-webapp` project directory.
+**CRITICAL**: For this to work properly, you must either set the "Working directory" (under Arguments tab of Run Configurations dialog box) to the absolute path of the `onebusaway-webapp` project directory.
 
 If you have ideas for improving this, I'm all ears.
 
