@@ -266,6 +266,8 @@ Be sure to change path/to/your/transit_data_bundle to the path to your transit b
 
 Before you can deploy the OneBusAway webapp for the main OneBusAway web page interface, you need to do some additional configuration for the [Google Web Toolkit (GWT)](https://developers.google.com/web-toolkit/).  GWT is used to build and optimize complex browser-based applications from Java code.  Therefore, you need to generate the OBA webapp JavaScript using GWT.
 
+GWT can be difficult to configure/use - if you're a beginner, we suggest getting onebusaway-transit-data-federation-webapp and onebusaway-api-webapp configured and up and running first.  Once those are working, then try setting up the onebusaway-webapp project.
+
 **Note**:  You'll need the Google Plugins for Eclipse and the GWT SDK for this, which you can install from [here](https://developers.google.com/eclipse/docs/getting_started).  Make sure you download the version that matches your Eclipse version.  When installing in Eclipse, make sure you install the "Google Plugin for Eclipse", the "GWT Designer for GPE", and the "SDKs->Google Web Toolkit".
 
 To compile the GWT sources, go to the command line and go to the **root** `onebusaway-application-modules` parent module (i.e., **NOT** the webapp project).  Note that you'll need [Maven](http://maven.apache.org/) installed and configured to be executable from the command line.  Then, execute the following:
