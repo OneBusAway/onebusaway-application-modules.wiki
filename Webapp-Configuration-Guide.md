@@ -8,7 +8,7 @@ The `onebusaway-webapp` module provides all the web-based user interfaces.  That
 
 We use the [Apache Struts 2.x framework](http://struts.apache.org/2.x/) for mapping incoming web requests to Java action handlers and mapping action results for rendering the response.  For the most part, we use standard JSP for generating HTML responses.
 
-For much of the AJAX-ified tools in the standard web interface, we use the [Google Web Tool](http://code.google.com/webtoolkit/), which compiles Java code into optimized javascript.  See some specific notes on working with GWT below.
+For much of the AJAX-ified tools in the standard web interface, we use the [Google Web Toolkit (GWT)](http://code.google.com/webtoolkit/), which compiles Java code into optimized javascript.  See some specific notes on working with GWT below.
 
 For a deep-dive through the OBA technology stack, check out the [An Example Webpage Request page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/An-Example-Webpage-Request) that details how a HTTP request in processed and turned into a response.
 
