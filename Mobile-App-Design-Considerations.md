@@ -3,7 +3,7 @@ Interested in creating a mobile app that uses [OneBusAway](https://github.com/On
 Before you start your own app, check out the existing open-source OneBusAway (OBA) apps to get ideas, and make sure you're not duplicating features that already exist:
  * [iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone/wiki) - Contact the developers at iphone-app@onebusaway.org
  * [Android mobile app](https://github.com/paulcwatts/onebusaway-android) - Contact the developers at android-app@onebusaway.org
- * [Windows Phone mobile app](https://onebusawaywp7.codeplex.com/) - Contact the developers at windows-phone-app@onebusaway.org
+ * [Windows Phone mobile app](https://onebusawaywp7.codeplex.com/) - Contact the developers at windows-app@onebusaway.org
  * [Windows 8](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7) - Contact the developers at windows-app@onebusaway.org
 
 You may want to contact the developers to see if you can pitch in to add new features to the existing apps.  Or, create a new OBA app for a new platform!
