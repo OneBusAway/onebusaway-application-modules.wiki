@@ -341,11 +341,11 @@ You should see a list of the supported agencies (based on the GTFS data you used
 * Now you can start tomcat and allow it time to load. Then try out these links mine look like this: `http://10.17.10.10:8080/onebusaway-webapp/where/sign/stop.action?id=Calgary+Transit_5697` or `http://10.17.10.10:8080/onebusaway-webapp/where/standard/`
 * If you run into issues check your tomcat log files mine is here `C:\Program2\apache-tomcat-7.0.47\logs`, I think it is mostly because of memory issues with tomcat or Java environment variables/version and JAVA OPTIONS. I use Tomcat 7.0.47 and Java JDK 7.0.45. To set you tomcat memory  OPTIONS you can look on line here http://stackoverflow.com/questions/17147117/in-which-file-tomcat-java-memory-options-are-saved or Java environment and OPTIONS try this link http://stackoverflow.com/questions/2619584/how-to-set-java-home-on-windows-7. Or post your question here for help https://groups.google.com/forum/#!forum/onebusaway-developers.
 
-## Deploying the OBA apps in Tomcat web server (Linux)
+## Linux Hints and Tips
 
-- Work in progress, go 
+- Work in progress, see:
 
-    https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide-In-Progress
+    https://github.com/OneBusAway/onebusaway-application-modules/wiki/Linux-Hints-and-Tips
 
 
 ## What's Next?
