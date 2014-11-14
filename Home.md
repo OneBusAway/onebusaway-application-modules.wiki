@@ -7,11 +7,11 @@ The OneBusAway application suite's primary function is to share real-time public
     * [Sign-mode](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Sign-Mode) - Same information as the standard web interface, but in a large format for large displays (e.g., large televisions)
     * A mobile-optimized version of the web interface for smart phone mobile browsers
     * A text-only version of the web interface for more-basic mobile browsers
-  * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API project implements a [OneBusAway GTFS-realtime export](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/api/gtfs-realtime.html) feature, and also powers the:
-    * [OneBusAway iPhone mobile app](https://github.com/OneBusAway/onebusaway-iphone)
-    * [OneBusAway Android mobile app](https://github.com/OneBusAway/onebusaway-android)
-    * [OneBusAway Windows Phone mobile app](https://github.com/OneBusAway/onebusaway-windows-phone)
-    * [OneBusAway Windows 8 app](https://github.com/OneBusAway/onebusaway-windows8)
+  * [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - A RESTful web-service that can be used to quickly write applications built on top of transit data. This API project implements a [OneBusAway GTFS-realtime export](http://developer.onebusaway.org/modules/onebusaway-application-modules/current-SNAPSHOT/api/gtfs-realtime.html) feature, and also powers the following apps:
+    * [OneBusAway iOS (iPhone)](https://github.com/OneBusAway/onebusaway-iphone)
+    * [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android)
+    * [OneBusAway Windows Phone](https://github.com/OneBusAway/onebusaway-windows-phone)
+    * [OneBusAway Windows 8](https://github.com/OneBusAway/onebusaway-windows8)
   * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
   * [OneBusAway Watchdog](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Watchdog) - A module hosting webservices for monitoring realtime data
