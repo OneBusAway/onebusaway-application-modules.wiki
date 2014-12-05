@@ -32,6 +32,7 @@ http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/ping |	1 i
 Agency - Schedule	| |	
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/schedule/agency/total |	Count of agencies loaded in current bundle |	See agency-id-list for more details
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/schedule/agency/id-list |	Array of agencyIds loaded from current bundle |	Exposes currently configured agencies.
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/schedule/agency/1/expiry-date-delta | Number of days left before the data bundle for this agency expires | Based on the bundle service dates for this agency - the latest service date is used as the expiration date for the bundle.
 Trip - Schedule		| |
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/schedule/trip/1/total |	Count of scheduled trips	Per agency . |
 Agency - Realtime		| |
@@ -48,7 +49,18 @@ http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/s
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/stop/1/unmatched-ids |	Array of stopIds not found in bundle	| Search for these stopIds in agency provided bundle and report to agency
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/stop/1/matched |	Count of stop Ids matched to the current bundle	|
 Location - Realtime	| |	
-http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/location/1/total |	Count of coordinates reported for Id	
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/location/1/total |	Count of coordinates reported for Id	|
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/location/1/invalid |	Count of coordinates not inside agency bounding box	| Bounding box is defined from bundle
 http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/location/1/invalid-lat-lons |	Array of invalid lat/lons	|
-
+Delta - Realtime     | |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/average-matched-trips  | Difference between current matched trips and long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/average-matched-trips-pct  | Percentage change of current matched trips against long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/average-unmatched-trips  | Difference between current unmatched trips and long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/average-unmatched-trips-pct  | Percentage change of current unmatched trips against long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/buses-in-service-pct  | Percentage change of buses in service pct against long-term average | This is a percentage change in percentage values.
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/matched-stops-pct | Percentage change of current matched stops against long-term average | 
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/unmatched-stops-pct   | Percentage change of current unmatched stops against long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/trip-total-pct  | Percentage change of current total trips against long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/trip-schedule-realtime-diff-pct  | Percentage change of current scheduled vs. realtime trips against long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/location-total-pct  | Percentage change of current total locations reported against long-term average |
+http://developer.onebusaway.org/onebusaway-watchdog-webapp/api/metric/realtime/delta/1/location-invalid-lat-lon-pct  | Percentage change of current total invalid locations reported against long-term average |
