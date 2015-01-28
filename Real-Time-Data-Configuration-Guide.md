@@ -23,7 +23,7 @@ Here is a full example:
       <value>SomeAgencyIdB</value>
     </list>
   </property>
-  <!-- Optionally remap multiple agency ids in the GTFS-rt Service Alerts feed -->
+  <!-- Optionally remap one or more agency ids in the GTFS-rt Service Alerts feed -->
   <property name="alertAgencyIdMap">
     <map>
       <entry key="agencyIdInFeed" value="remappedAgencyId" />
