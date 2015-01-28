@@ -16,16 +16,25 @@ Here is a full example:
   <property name="refreshInterval" value="30"/>
   <!-- Optionally configure the agency id we use to match incoming data -->
   <property name="agencyId" value="SomeAgencyId" />
+  <!-- Optionally configure multiple agency ids we use to match incoming data -->
   <property name="agencyIds>
     <list>
       <value>SomeAgencyIdA</value>
       <value>SomeAgencyIdB</value>
     </list>
   </property>
+  <!-- Optionally remap multiple agency ids in the GTFS-rt Service Alerts feed -->
+  <property name="alertAgencyIdMap">
+    <map>
+      <entry key="agencyIdInFeed" value="remappedAgencyId" />
+    </map>
+  </property>
 </bean>
 ~~~
 
 You can additionally specify a *refreshInterval* that controls how often we query the URLs, in seconds. If you are deploying a multi-agency instance of OneBusAway, you may also need to specify the *agencyId* or *agencyIds* of the transit agency to associate the incoming GTFS-realtime data with. This allows you to define multiple incoming GTFS-realtime data-sources from different agencies in the same system.
+
+If you're remapping agencyIds in your GTFS data, you may need to remap any agencyIds that appear in your GTFS-rt Service Alerts feed contents.  You can do this by specifying the original and new agencyIds in the *alertAgencyIdMap* property.  For example, if you wanted to remap the agencyId of `1` to `PSTA`, you would use the entry `<entry key="1" value="PSTA" />`.  See [this issue](https://github.com/OneBusAway/onebusaway-application-modules/issues/114) for details.
 
 # SIRI VM
 
