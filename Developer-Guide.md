@@ -361,6 +361,7 @@ Check out the following additional developer resources for the API and webapp pr
 * [Database Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Database-Guide) - Info on using different types of database management systems with OneBusAway.
 * [Wiki Configuration Guide](https://github.com/OneBusAway/onebusaway/wiki/Wiki-Integration) - Information on how to configure the OneBusAway integrated wiki.
 * [REST API Documentation](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) - Info on all the API calls that are supported by the `onebusaway-api-webapp`.
+* [GTFS Maintenance] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Maintenance) - Information on how to handle GTFS updates
 
 And check out the other ways to share OneBusAway info via SMS and Phone IVR webapps:
 * [Phone IVR Configuration Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Phone-Service-Configuration-Guide) - More information on how to configure the OneBusAway Phone webapp that uses an interactive-voice-response (IVR) interface.
