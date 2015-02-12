@@ -11,7 +11,7 @@ For the basic case lets assume setup with single machine running application ser
 6. Monitor onebusaway-transit-data-federation-webapp log to make sure trip planner graph initialized successfully
 
 More Advanced Scenario
-For this case lets assume QA and PROD environments with identical setup having two machines each running application server with onebusaway-transit-data-federation-webapp and data bundle at C:\OneBusAway\bundle. For scalability and high availability lets assume we are using load balancer. Provided we have existing and new GTFS that need to be served.
+For this case lets assume QA and PROD environments with identical setup having two machines each running application server with onebusaway-transit-data-federation-webapp and data bundle at C:\OneBusAway\bundle. For scalability and high availability lets assume we are using load balancer. Provided there is an existing and new GTFS that need to be combined.
 
 For QA
 1. Merge existing GTFS with new-one
@@ -22,6 +22,13 @@ For QA
 6. Bring server #1 into load balancer rotation, take server #2 out
 7. Update server #2  using same procedure as in Basic Setup
 8. Bring server #2 into load balancer rotation
+
+At this point QA is running merged GTFS bundle and is available for testing through REST API and / or user-facing applications.
+
+For PROD - use the same process as for QA minus GTFS merge, validation, and compile. Instead copy tested bundle from QA.
+
+As an alternative to start  / stopping / rotating application servers "hot swapping" features may be used as they are in OBA NYC in onebusaway-application-modules.
+
 
 
 
