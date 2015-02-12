@@ -1,7 +1,7 @@
 When service ids expire in GTFS, the update is necessary to provide users with non-interrupted service for onebusaway applications. This page describes process of manually updating GTFS bundle for onebusaway applications.  
   
 ## Basic Scenario  
-For the basic case lets assume setup with single machine running application server with onebusaway-transit-data-federation-webapp and data bundle at C:\OneBusAway\bundle. This is reasonable setup for doing proof of concept with onebusaway. However, it does not take into consideration date validation and testing, or server downtime.
+For the basic case lets assume setup with single machine running application server with onebusaway-transit-data-federation-webapp and data bundle at C:\OneBusAway\bundle. This is reasonable setup for doing proof of concept with onebusaway. However, it does not take into consideration data validation and testing, or server downtime.
 
 1. Compile GTFS using FederatedTransitDataBundleCreatorMain.java in onebusaway-transit-data-federation-builder
 2. Stop application server
