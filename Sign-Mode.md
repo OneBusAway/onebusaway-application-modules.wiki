@@ -2,7 +2,7 @@ OneBusAway provides a mode optimized for showing real-time arrival information o
 
 ![Large TV display in a store showing OneBusAway real-time arrival info](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/Sign.jpeg)
 
-Photo by Atomic Taco.
+*Photo by Atomic Taco*
 
 To use sign-mode, use the [standard web interface](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web) to browse to your favorite stop. The URL for the page should have form like:
 ~~~
