@@ -23,4 +23,4 @@ There are a number of parameters you can add to the URL to tweak the behavior of
 * minutesAfter=N - Exclude vehicles arriving more than N minutes from now.
 * refresh=N - Automatically refresh the page every N seconds.
 
-If your TV doesn't have a built-in browser, you might want to check out cheap adapters such as [Google Chromecast](http://www.google.com/chrome/devices/chromecast/) - for $35, it plugs into your TV's HDMI port and you can "cast" the browser to the screen from regular Android device (or computer).
+If your TV doesn't have a built-in browser, you might want to check out cheap adapters such as [Google Chromecast](http://www.google.com/chrome/devices/chromecast/) - for $35, it plugs into your TV's HDMI port and you can "cast" the browser sign page to the screen from a regular Android device (or computer).
