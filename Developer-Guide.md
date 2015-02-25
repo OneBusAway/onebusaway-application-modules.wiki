@@ -1,5 +1,7 @@
 This guide is designed to get you up and running with the OneBusAway application suite source code as quickly as possible.  For more general documentation on OneBusAway development, including details about contributing changes, code-style, and other details, check out the [Contribution Guide](https://github.com/OneBusAway/onebusaway/wiki/Developer-Guide).
 
+If you don't want to dig into the code, but just want to get a demo instance up quickly, checkout the [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Quickstart-Guide).
+
 ## Getting the Source and Importing it into Eclipse
 
 This tutorial was tested using [Eclipse IDE for Java EE Developers Juno (4.2) 64-bit](http://www.eclipse.org/downloads/) on Windows 7 64-bit with the most recent release version of all plugins as of early August 2012.
