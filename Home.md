@@ -29,7 +29,7 @@ Here are the high-level steps you'll need to take to launch the OneBusAway mobil
 5. Do some quality-control testing of arrival times
 6. Request to be added as [a OneBusAway region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#oba-region-admins---setting-up-a-new-onebusaway-region)
 
-### Setting up a OneBusAway server
+#### Setting up a OneBusAway server
 
 There are two options for setting up your own OneBusAway instance:
 * [Quick-Start Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Quickstart-Guide) - We provide a Quick-Start bundle designed to get you up and running quickly with OneBusAway.
