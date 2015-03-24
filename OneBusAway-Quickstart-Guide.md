@@ -55,7 +55,7 @@ java -Xmx1G -server -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.
 To run the application suite:
 
 ~~~
-java -jar onebusaway-quickstart-assembly.war \
+java -jar onebusaway-quickstart-assembly-1.1.13.war \
  -webapp \
  -gtfsRealtimeAlertsUrl=http://api.bart.gov/gtfsrt/alerts.aspx \
  -gtfsRealtimeTripUpdatesUrl=http://api.bart.gov/gtfsrt/tripupdate.aspx \
