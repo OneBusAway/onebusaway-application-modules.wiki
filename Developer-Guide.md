@@ -4,7 +4,7 @@ If you don't want to dig into the code, but just want to get a demo instance up 
 
 ## Getting the Source and Importing it into Eclipse
 
-This tutorial was tested using [Eclipse IDE for Java EE Developers Juno (4.2) 64-bit](http://www.eclipse.org/downloads/) on Windows 7 64-bit with the most recent release version of all plugins as of early August 2012.
+This tutorial was tested using [Eclipse IDE for Java EE Developers Juno (4.2) 64-bit] and [Kepler Release 2 64 bit Window 7 64 bit] (http://www.eclipse.org/downloads/) on Windows 7 64-bit with the most recent release version of all plugins as of early August 2012.
 
 The Git repository for the `onebusaway-application-modules` project is available at:
 
