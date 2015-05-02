@@ -39,7 +39,7 @@ If you're running from the command-line, you can quickly build a bundle with the
 
     org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain /path/to/your/GTFS.zip /path/to/your/transit_data_bundle
 
-### In Eclipse
+### or In Eclipse
 
 If you're building from within Eclipse, right-click on the "onebusaway-transit-data-federation-builder" project, then "Run As->Run Configurations."  You'll need to create a new Run Configuration.  To do this, right-click on "Java Application" in the left pane, and click on "New".  Click on the new configuration that appears under the "Java Application Node."  Change the "Name" at the top to "OneBusAway_BundleBuilder".  Set the "Project:" field to `onebusaway-transit-data-federation-builder`, and the "Main class:" field to `org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain`.  Click on the "Arguments" tab, and add the following to the "Program Arguments:" field:
 ~~~
