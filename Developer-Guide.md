@@ -51,6 +51,8 @@ In the "VM arguments:" field, enter `-Xmx2000m` (if you get stackoverflow error 
 
 Click on "Apply", and then "Run" to start building your bundle.  
 
+Note: my city almost always has bad gtfs data and that gave a major headache troubleshooting the configuration, hence this process always fails for me, if in the same circumstance i recommend you to try with Tampa a small and good set of gtfs http://www.gohart.org/developers/
+
 ### Common problems building bundle
 
 If you get a "InvalidStopToShapeMappingException" during graph building, there are likely issues with your GTFS data.  See the [Stop to Shape Matching page] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for help.
