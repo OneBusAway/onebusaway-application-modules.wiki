@@ -42,7 +42,7 @@ To run the sms webapp, you need to follow a couple of steps:
   a. Be sure to add the `onebusaway-sms-webapp` project to the server you setup
 3. Configure appropriate data sources for the webapp: [#Configuring_Data_Sources_for_the_Webapp Configuring Data Sources...]
 4. Start the server and check for exceptions
-5. Browse to the results at http://localhost:8080/onebusaway-sms-webapp/sms/textmarks.action?phoneNumber=2065551234&message=%23help
+5. Browse to the results at [http://localhost:8080/onebusaway-sms-webapp/sms/textmarks.action?phoneNumber=2065551234&message=%23help](http://localhost:8080/onebusaway-sms-webapp/sms/textmarks.action?phoneNumber=2065551234&message=%23help)
 
 ## Configuring Data Sources for the SMS Webapp
 
