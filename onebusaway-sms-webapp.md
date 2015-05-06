@@ -1,4 +1,4 @@
-The `onebusaway-sms-webapp` module provides the SMS interface, with support for the [http://www.textmarks.com/ Textmarks] SMS service.  Textmarks is a free, ad-supported SMS shortcode service that allows you to return dynamic responses to incoming keyword-prefixed text messages.  See http://onebusaway.org/where/sms.html for more info on using the OneBusAway SMS service.
+The `onebusaway-sms-webapp` module provides the SMS interface, with support for the [Textmarks](http://www.textmarks.com/) SMS service.  Textmarks is a free, ad-supported SMS shortcode service that allows you to return dynamic responses to incoming keyword-prefixed text messages.  See http://onebusaway.org/where/sms.html for more info on using the OneBusAway SMS service.
 
 The Textmark service works by taking an incoming text message like:
 
@@ -6,7 +6,7 @@ The Textmark service works by taking an incoming text message like:
 
 and mapping it to a HTTP request:
 
-    http://onebusaway.org/textmarks.html?phoneNumber=12065551234&message=%23bookmarks%20add
+    http://localhost:8080/onebusaway-sms-webapp/sms/textmarks.action?phoneNumber=12065551234&message=%23bookmarks%20add
 
 The body of the HTML in the response will be sent back to the user as an SMS response.  Thus, generating SMS responses isn't much different than generating a webpage, so we use many of the same technologies that we use in the regular [[onebusaway-webapp]], including Java servlets, Apache Struts, and JSPs.
 
@@ -42,7 +42,7 @@ To run the sms webapp, you need to follow a couple of steps:
   a. Be sure to add the `onebusaway-sms-webapp` project to the server you setup
 3. Configure appropriate data sources for the webapp: [#Configuring_Data_Sources_for_the_Webapp Configuring Data Sources...]
 4. Start the server and check for exceptions
-5. Browse to the results at http://localhost:8080/onebusaway-sms-webapp/textmarks.action?phoneNumber=2065551234&message=%23help
+5. Browse to the results at http://localhost:8080/onebusaway-sms-webapp/sms/textmarks.action?phoneNumber=2065551234&message=%23help
 
 ## Configuring Data Sources for the SMS Webapp
 
