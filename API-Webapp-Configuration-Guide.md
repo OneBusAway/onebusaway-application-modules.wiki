@@ -15,10 +15,8 @@ It is **strongly recommended** that you generate new API keys using the "Generat
 Browse to the following url:
 ~~~
 http://localhost:8080/admin/api-keys.action
-
-example in my case: http://localhost:8080/onebusaway-webapp/admin/api-keys.action
 ~~~
-where the base URL is changed to reflect your installation location. Through this interface, you can add, edit, and delete API keys, along with determining how much traffic is allowed from the specified key.
+where the base URL is changed to reflect your installation location (example in my case: http://localhost:8080/onebusaway-webapp/admin/api-keys.action). Through this interface, you can add, edit, and delete API keys, along with determining how much traffic is allowed from the specified key.
 
 Note that there is currently [an issue](https://github.com/OneBusAway/onebusaway-application-modules/issues/51) with API key management from the Admin Interface.
 
