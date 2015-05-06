@@ -1,4 +1,4 @@
-Customer issues added by ST staff:
+Received via email to Sound Transit:
 * OBA not showing Community Transit route 105 stops south of Canyon Creek Fwy Station [[#30|https://github.com/SoundTransit/soundtransit-rds/issues/30]]
 * King County Metro route 916 not included [[#31|https://github.com/SoundTransit/soundtransit-rds/issues/31]]
 * User reported list of real-time accuracy issues & ghost buses [[#32|https://github.com/SoundTransit/soundtransit-rds/issues/32]]:
