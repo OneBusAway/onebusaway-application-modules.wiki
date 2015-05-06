@@ -2,9 +2,9 @@ Received via email to Sound Transit:
 * OBA not showing Community Transit route 105 stops south of Canyon Creek Fwy Station [[#30|https://github.com/SoundTransit/soundtransit-rds/issues/30]]
 * King County Metro route 916 not included [[#31|https://github.com/SoundTransit/soundtransit-rds/issues/31]]
 * User reported list of real-time accuracy issues & ghost buses [[#32|https://github.com/SoundTransit/soundtransit-rds/issues/32]]:
-  * Route 12 - not showing real-time arrivals
-  * Route 14 - inaccurate
-  * Route 71 - only shows real-time after it has left, prior to that it's schedule time only
-  * Route 75 - inaccurate (specifically reported from stop 9800 on Sand Point Way & NE 103rd St.
-  * Route 99 - inaccurate / ghost buses
-  * Route 540 - inaccurate/ ghost buses
+   * Route 12 - not showing real-time arrivals
+   * Route 14 - inaccurate
+   * Route 71 - only shows real-time after it has left, prior to that it's schedule time only
+   * Route 75 - inaccurate (specifically reported from stop 9800 on Sand Point Way & NE 103rd St.
+   * Route 99 - inaccurate / ghost buses
+   * Route 540 - inaccurate/ ghost buses
