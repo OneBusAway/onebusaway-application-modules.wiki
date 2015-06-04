@@ -56,7 +56,7 @@ This question applies to three groups of apps that interface with an OBA REST AP
 
 ### Using the official OBA Mobile Apps with your OBA Server
 
-For the official OBA mobile apps to work with your OneBusAway server, you must add the following keys to the data-sources.xml file for the opentripplanner-api-webapp (or add them via the onebusaway-webapp "Add Key" management console):
+For the official OBA mobile apps to work with your OneBusAway server, you must add the following keys to the `data-sources.xml` file for the opentripplanner-api-webapp (or add them via the onebusaway-webapp "Add Key" management console):
 
 * **Android:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=`
 * **iPhone:** `org.onebusaway.iphone`
