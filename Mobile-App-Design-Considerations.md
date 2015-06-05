@@ -25,6 +25,8 @@ The existing iPhone and Android apps both have settings where you can update the
 
 To be clear, the above keys should NOT be used in your own mobile app, these keys are reserved for the exiting OBA native open-source mobile apps listed at the top of this section.
 
+See the [Multi-region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) once you've tested your OBA server with the OBA apps to see how you can be added as a new OneBusAway region.
+
 ## The Anatomy of OBA-related Transit APIs
 
 Like many open-source projects, OneBusAway is changing quickly.  Check out the [OBA RESTful API Roadmap] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap) for a list of APIs that are currently supported in OneBusAway, as well as the plan for what APIs will be supported in the future.
