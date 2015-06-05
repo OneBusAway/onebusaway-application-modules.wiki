@@ -27,7 +27,9 @@ Here are the high-level steps you'll need to take to launch the OneBusAway mobil
 3. Implement a [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) or [SIRI](http://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information) real-time data feed *(We also support [other formats](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide))*
 4. Set up [a OneBusAway server](https://github.com/OneBusAway/onebusaway-application-modules/wiki#setting-up-a-onebusaway-server)
 5. Do some quality-control testing of arrival times
-6. Request to be added as [a OneBusAway region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region#oba-region-admins---setting-up-a-new-onebusaway-region)
+6. Request to be added as a OneBusAway region
+
+See the [multi-region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) for more details.
 
 #### Setting up a OneBusAway server
 
@@ -73,7 +75,7 @@ To create a local copy of the repository, use the following command:
  * [Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - How to set up your own OneBusAway instance using the code and Eclipse.
  * [Troubleshooting tips](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) - Having problems?  Check out this guide.
  * [Mobile App Design Considerations](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations) - Want to create a mobile app for OneBusAway?  Check out this page first.
- * [Multi-Region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) - OneBusAway is launching in [new cities](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments)!  Check out this page to see how we're making the mobile apps available across all OneBusAway servers.
+ * [Multi-Region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) - OneBusAway is launching in [new cities](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments)!  Check out this page to learn how to launch the OneBusAway apps in your city.
  * [Contribution Guide](https://github.com/OneBusAway/onebusaway/wiki/Developer-Guide) - Information for developers on how to contribute code to OneBusAway, including general code conventions, how to submit patches, etc.
  * [Project Governance](https://github.com/OneBusAway/onebusaway/wiki/Governance) - Guide to OneBusAway project governance
  * [Maven Repository Info](https://github.com/OneBusAway/onebusaway/wiki/Maven-Repository) - Where the release and snapshot artifacts of OneBusAway libraries are found.
