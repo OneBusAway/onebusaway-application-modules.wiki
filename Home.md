@@ -29,6 +29,8 @@ Here are the high-level steps you'll need to take to launch the OneBusAway mobil
 5. Do some quality-control testing of arrival times
 6. Request to be added as a OneBusAway region
 
+**Note that you may be able to use other open-source projects, such as [TransiTime](https://github.com/Transitime/core/wiki), to go directly from raw vehicle locations to arrival times that are shared via GTFS-realtime and SIRI - this would replace Steps 2 and 3 above.**
+
 See the [multi-region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) for more details.
 
 #### Setting up a OneBusAway server
