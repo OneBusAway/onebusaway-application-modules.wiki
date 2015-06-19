@@ -29,8 +29,6 @@ Here are the high-level steps you'll need to take to launch the OneBusAway mobil
 5. Do some quality-control testing of arrival times
 6. Request to be added as a OneBusAway region
 
-**Note that **
-
 See the [multi-region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) for more details.
 
 #### Setting up a OneBusAway server
