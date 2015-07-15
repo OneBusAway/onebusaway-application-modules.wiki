@@ -10,7 +10,9 @@ Here is a full example:
 ~~~
 <bean class="org.onebusaway.transit_data_federation.impl.realtime.gtfs_realtime.GtfsRealtimeSource">
   <property name="tripUpdatesUrl" value="http://url/to/gtfs-realtime/trip-updates" />
+  <!-- Optionally set the Vehicle Positions endpoint -->  
   <property name="vehiclePositionsUrl" value="http://url/to/gtfs-realtime/vehicle-positions" />
+  <!-- Optionally set the Service Alerts endpoint -->  
   <property name="alertsUrl" value="http://url/to/gtfs-realtime/alerts" />
   <!-- Optionally set the refresh interval - how often we query the URLs, in seconds (default=30) -->
   <property name="refreshInterval" value="30"/>
