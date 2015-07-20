@@ -12,6 +12,7 @@ The OneBusAway application suite's primary function is to share real-time public
     * [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android)
     * [OneBusAway Windows Phone](https://github.com/OneBusAway/onebusaway-windows-phone)
     * [OneBusAway Windows 8](https://github.com/OneBusAway/onebusaway-windows8)
+    * [OneBusAway Fire Phone (based on Android)](https://github.com/OneBusAway/onebusaway-android)
   * [OneBusAway Phone](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - A Interactive Voice Response (IVR) phone application for accessing real-time transit information
   * [OneBusAway SMS](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Phone-and-SMS) - An SMS service for accessing real-time transit information
   * [OneBusAway Watchdog](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Watchdog) - A module hosting webservices for monitoring realtime data
