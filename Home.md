@@ -74,7 +74,7 @@ To create a local copy of the repository, use the following command:
 ## Developer Information
 
  * [Installation Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide) - How to set up your own OneBusAway instance using the code and Eclipse.
-* [Real-time Data Compatibility](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) - Have a real-time transit data source (e.g., GTFS-realtime, SIRI)?  Check out this page to see how you can make it work with OneBusAway.
+ * [Real-time Data Compatibility](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide) - Have a real-time transit data source (e.g., GTFS-realtime, SIRI)?  Check out this page to see how you can make it work with OneBusAway.
  * [Troubleshooting tips](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) - Having problems?  Check out this guide.
  * [Mobile App Design Considerations](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Mobile-App-Design-Considerations) - Want to create a mobile app for OneBusAway?  Check out this page first.
  * [Multi-Region](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) - OneBusAway is launching in [new cities](https://github.com/OneBusAway/onebusaway/wiki/OneBusAway-Deployments)!  Check out this page to learn how to launch the OneBusAway apps in your city.
