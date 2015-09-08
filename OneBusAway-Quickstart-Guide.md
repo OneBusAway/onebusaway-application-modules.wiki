@@ -72,7 +72,32 @@ The REST API should now be up and running, so you can query the OBA REST API for
 
 We suggest you first start by retrieving the set of agencies supported in your OneBusAway instance using the [agencies-with-coverage](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/agencies-with-coverage.html) method:
 
-http://localhost:8080/api/where/agencies-with-coverage.json?key=TEST
+[http://localhost:8080/api/where/agencies-with-coverage.json?key=TEST](http://localhost:8080/api/where/agencies-with-coverage.json?key=TEST)
+
+~~~
+{"code":200,
+"currentTime":1441719853231,
+"data":{
+"limitExceeded":false,
+"list":[
+{"agencyId":"Hillsborough Area Regional Transit",
+"lat":27.976910500000002,
+"latSpan":0.5424609999999994,
+"lon":-82.445851,
+"lonSpan":0.576357999999999}],
+"references":{
+"agencies":[
+{"disclaimer":"",
+"id":"Hillsborough Area Regional Transit",
+"lang":"en",
+"name":"Hillsborough Area Regional Transit",
+"phone":"813-254-4278",
+"privateService":false,
+"timezone":"America/New_York",
+"url":"http://www.gohart.org"}
+],"
+routes":[],"situations":[],"stops":[],"trips":[]}},"text":"OK","version":2}
+~~~
 
 ### Stops for Location
 
