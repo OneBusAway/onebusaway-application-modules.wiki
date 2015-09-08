@@ -68,6 +68,12 @@ This specifies that GTFS-realtime alerts and trip-updates should be pulled from 
 
 The REST API should now be up and running, so you can query the OBA REST API for a variety of transit information via pasting the below URLs into your web browser.
 
+### Agencies with coverage
+
+We suggest you first start by retrieving the set of agencies supported in your OneBusAway instance using the [agencies-with-coverage](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/agencies-with-coverage.html) method:
+
+http://localhost:8080/api/where/agencies-with-coverage.json?key=TEST
+
 ### Stops for Location
 
 Retrieve the set of stops near a location using the [stops-for-location](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/methods/stops-for-location.html) method:
