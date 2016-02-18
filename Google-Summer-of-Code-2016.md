@@ -14,7 +14,7 @@ There are currently two significant barriers to using the TransiTime and OneBusA
 
 2. **Ongoing maintenance of the TransiTime prediction engine** - The second barrier is that once TransiTime is installed, it needs to have its historical data sets updated on a regular basis to improve the predictions. The second goal of this project is to automate this process as the software runs rather than as a manual step by the administrator.This automation could be achieved by introducing a caching mechanism to TransiTime such as [Ehcache](http://www.ehcache.org/) or [Apache Commons JCS](https://commons.apache.org/proper/commons-jcs/). This would allow the system update its historical data as it runs and in turn produce predictions based on this data. A historical average of the last three days trips on the same route would be one method. A more complex method such as a [Kalman filter](https://en.wikipedia.org/wiki/Kalman_filter) could also be used to calculate predictions based on the data in the cache.
 
-### References
+#### References
 
 [1] Kari Edison Watkins, Brian Ferris, Alan Borning, G. Scott Rutherford, and David Layton (2011), "Where Is My Bus? Impact of mobile real-time information on the perceived and actual wait time of transit riders," Transportation Research Part A: Policy and Practice, Vol. 45 pp. 839-848.
 [2] C. Cluett, S. Bregman, and J. Richman (2003). "Customer Preferences for Transit ATIS," Federal Transit Administration.  Available at  http://ntl.bts.gov/lib/jpodocs/repts_te/13935/13935.pdf#sthash.jwn5Oltr.dpuf
