@@ -16,11 +16,11 @@ There are currently two significant barriers to using the TransiTime and OneBusA
 
 #### References
 
-[1] Kari Edison Watkins, Brian Ferris, Alan Borning, G. Scott Rutherford, and David Layton (2011), "Where Is My Bus? Impact of mobile real-time information on the perceived and actual wait time of transit riders," Transportation Research Part A: Policy and Practice, Vol. 45 pp. 839-848.
-[2] C. Cluett, S. Bregman, and J. Richman (2003). "Customer Preferences for Transit ATIS," Federal Transit Administration.  Available at  http://ntl.bts.gov/lib/jpodocs/repts_te/13935/13935.pdf#sthash.jwn5Oltr.dpuf
-[3] Lei Tang and Piyushimita Thakuriah (2012), "Ridership effects of real-time bus information system: A case study in the City of Chicago," Transportation Research Part C: Emerging Technologies, Vol. 22 pp. 146-161.
-[4] Brian Ferris, Kari Watkins, and Alan Borning (2010), "OneBusAway: results from providing real-time arrival information for public transit," in Proceedings of the 28th International CHI Conference on Human Factors in Computing Systems, Atlanta, Georgia, USA, pp. 1807-1816. 
-[5] A. Gooze, K. Watkins, and A. Borning (2013), "Benefits of Real-Time Information and the Impacts of Data Accuracy on the Rider Experience," in Transportation Research Board 92nd Annual Meeting, Washington, D.C., January 13, 2013. 
-[6] Brakewood, Macfarlane and Watkins (2015). The Impact of Real-Time Information on Bus Ridership in New York City.  Transportation Research Part C: Emerging Technologies, Volume 53, pp. 59-7
-[7] Google Transit Data Feed - "Other GTFS Tools" - https://code.google.com/archive/p/googletransitdatafeed/wikis/OtherGTFSTools.wiki
-[8] TransitWiki.org - "Creating and Maintaining a GTFS Dataset" - http://www.transitwiki.org/TransitWiki/index.php?title=General_Transit_Feed_Specification#Creating_and_Maintaining_a_GTFS_Dataset
+1. Kari Edison Watkins, Brian Ferris, Alan Borning, G. Scott Rutherford, and David Layton (2011), "Where Is My Bus? Impact of mobile real-time information on the perceived and actual wait time of transit riders," Transportation Research Part A: Policy and Practice, Vol. 45 pp. 839-848.
+2. C. Cluett, S. Bregman, and J. Richman (2003). "Customer Preferences for Transit ATIS," Federal Transit Administration.  Available at  http://ntl.bts.gov/lib/jpodocs/repts_te/13935/13935.pdf#sthash.jwn5Oltr.dpuf
+3. Lei Tang and Piyushimita Thakuriah (2012), "Ridership effects of real-time bus information system: A case study in the City of Chicago," Transportation Research Part C: Emerging Technologies, Vol. 22 pp. 146-161.
+4. Brian Ferris, Kari Watkins, and Alan Borning (2010), "OneBusAway: results from providing real-time arrival information for public transit," in Proceedings of the 28th International CHI Conference on Human Factors in Computing Systems, Atlanta, Georgia, USA, pp. 1807-1816. 
+5. A. Gooze, K. Watkins, and A. Borning (2013), "Benefits of Real-Time Information and the Impacts of Data Accuracy on the Rider Experience," in Transportation Research Board 92nd Annual Meeting, Washington, D.C., January 13, 2013. 
+6. Brakewood, Macfarlane and Watkins (2015). The Impact of Real-Time Information on Bus Ridership in New York City.  Transportation Research Part C: Emerging Technologies, Volume 53, pp. 59-7
+7. Google Transit Data Feed - "Other GTFS Tools" - https://code.google.com/archive/p/googletransitdatafeed/wikis/OtherGTFSTools.wiki
+8. TransitWiki.org - "Creating and Maintaining a GTFS Dataset" - http://www.transitwiki.org/TransitWiki/index.php?title=General_Transit_Feed_Specification#Creating_and_Maintaining_a_GTFS_Dataset
