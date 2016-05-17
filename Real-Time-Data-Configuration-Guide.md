@@ -16,9 +16,9 @@ Here is a full example:
   <property name="alertsUrl" value="http://url/to/gtfs-realtime/alerts" />
   <!-- Optionally set the refresh interval - how often we query the URLs, in seconds (default=30) -->
   <property name="refreshInterval" value="30"/>
-  <!-- Optionally configure the agency id we use to match incoming data -->
+  <!-- Optionally configure the agency id we use to match incoming real-time data to your GTFS data -->
   <property name="agencyId" value="SomeAgencyId" />
-  <!-- Optionally configure multiple agency ids we use to match incoming data -->
+  <!-- Optionally configure multiple agency ids we use to match incoming real-time data to your GTFS data -->
   <property name="agencyIds>
     <list>
       <value>SomeAgencyIdA</value>
