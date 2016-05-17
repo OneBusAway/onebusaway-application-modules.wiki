@@ -25,12 +25,13 @@ Here is a full example:
       <value>SomeAgencyIdB</value>
     </list>
   </property>
-  <!-- Optionally remap one or more agency ids in the GTFS-rt Service Alerts feed -->
+  <!-- Optionally remap one or more agency ids in the GTFS-rt Service Alerts feed - see https://github.com/OneBusAway/onebusaway-application-modules/issues/114 for details -->
   <property name="alertAgencyIdMap">
     <map>
       <entry key="agencyIdInFeed" value="remappedAgencyId" />
     </map>
   </property>
+  <!-- Optionally hide negative scheduled arrival times for this agency via "showNegativeScheduledArrivals" (only add this property if you have the problem explained in https://github.com/OneBusAway/onebusaway-application-modules/issues/162.  See https://github.com/OneBusAway/onebusaway-application-modules/pull/160 for the full property XML)
 </bean>
 ~~~
 
