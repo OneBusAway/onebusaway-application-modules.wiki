@@ -81,6 +81,8 @@ Here is a full example:
 </bean>
 ~~~
 
+Also note that in the [Data Processing Tools](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Real-Time-Data-Configuration-Guide#data-processing-tools) section below there is an open-source standalone **OrbCAD SQL Server to GTFS-realtime Converter** that you could also use in place of direct integration with OneBusAway.
+
 # MyBus
 
 Back in the day, OneBusAway supported just one kind of real-time data: the legacy MyBus system used by King County Metro. If you want to relive the glory days (and the MyBus servers are still up), you can enable the MyBus real-time feed by adding the following bean to your `data-sources.xml` file:
