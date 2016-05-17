@@ -39,6 +39,8 @@ You can additionally specify a *refreshInterval* that controls how often we quer
 
 If you're remapping agencyIds in your GTFS data, you may need to remap any agencyIds that appear in your GTFS-rt Service Alerts feed contents.  You can do this by specifying the original and new agencyIds in the *alertAgencyIdMap* property.  For example, if you wanted to remap the agencyId of `1` to `PSTA`, you would use the entry `<entry key="1" value="PSTA" />`.  See [this issue](https://github.com/OneBusAway/onebusaway-application-modules/issues/114) for details.
 
+If you have problems with the GTFS-realtime feed dropping predictions right as the bus passes a stop, and scheduled arrival times appearing, you'll need to hide negative scheduled arrival times for this agency via the `showNegativeScheduledArrivals` property.  This problem is further explained in [this issue](https://github.com/OneBusAway/onebusaway-application-modules/issues/162) and [this onebusaway-developers group discussion](https://groups.google.com/forum/#!topic/onebusaway-developers/oedNMEOas9w).  See [this pull request](https://github.com/OneBusAway/onebusaway-application-modules/pull/160) for the full property XML.
+
 # SIRI VM
 
 We support [SIRI](http://www.kizoom.com/standards/siri/) out of the box, including support for vehicle monitoring (VM) and situation exchange (SX). To add support, create a [SiriController](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-transit-data-federation-webapp/src/main/java/org/onebusaway/transit_data_federation_webapp/siri/SiriController.java) bean in your `data-sources.xml` file. Then specify /onebusaway-siri/${onebusaway-siri-version}/cli-request-spec.html}SIRI endpoint requests indicating your SIRI data-source. 
