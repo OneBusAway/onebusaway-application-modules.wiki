@@ -43,7 +43,7 @@ If you have problems with the GTFS-realtime feed dropping predictions right as t
 
 # SIRI VM
 
-We support [SIRI](http://www.kizoom.com/standards/siri/) out of the box, including support for vehicle monitoring (VM) and situation exchange (SX). To add support, create a [SiriController](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-transit-data-federation-webapp/src/main/java/org/onebusaway/transit_data_federation_webapp/siri/SiriController.java) bean in your `data-sources.xml` file. Then specify /onebusaway-siri/${onebusaway-siri-version}/cli-request-spec.html}SIRI endpoint requests indicating your SIRI data-source. 
+We support [SIRI](http://user47094.vs.easily.co.uk/siri/schema/schemas.htm) out of the box, including support for vehicle monitoring (VM) and situation exchange (SX). To add support, create a [SiriController](https://github.com/OneBusAway/onebusaway-application-modules/blob/master/onebusaway-transit-data-federation-webapp/src/main/java/org/onebusaway/transit_data_federation_webapp/siri/SiriController.java) bean in your `data-sources.xml` file. Then specify /onebusaway-siri/${onebusaway-siri-version}/cli-request-spec.html}SIRI endpoint requests indicating your SIRI data-source. 
 
 Here is a full example:
 ~~~
