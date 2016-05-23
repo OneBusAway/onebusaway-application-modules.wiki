@@ -20,6 +20,8 @@ where the base URL is changed to reflect your installation location (example in 
 
 Note that there is currently [an issue](https://github.com/OneBusAway/onebusaway-application-modules/issues/51) with API key management from the Admin Interface.
 
+*IMPORTANT* - Please note that by default randomly-generated API keys will have a 100ms rate limit (i.e., "Min Api Request Interval" in the web admin console) - in other words, more than one request from a client can't occurred less than 100ms apart, otherwise the subsequent requests will get a `401 permission denied` error response.  If you trust the application using the key, you can change this to 0ms to remove the rate limit and allow more frequent requests.  For production apps that will be used by a large number of users, the rate limit will need to be set close to 0ms to avoid returning error messages to users.  When you add the API key by putting it in `data-sources.xml` (see below), no rate limit is applied to that key.
+
 ### Add a REST API Key in data-sources.xml
 
 It's possible to add an API key directly in your `data-sources.xml` configuration file. Simply add a section like:
@@ -43,6 +45,8 @@ If you need to add multiple API keys, add one bean for each new key, such as:
 ~~~
 
 Please note that the recommended practice for generating new API keys is to use the "Generate a random key" link on the OBA Admin interface in the onebusaway-webapp, as discussed in the first section, so that keys are unique across multiple OBA servers.
+
+When you add the API key by putting it in `data-sources.xml`, no rate limit is applied to that key (see previous section for more details on rate limits).
 
 ## Multi-Region Mobile Apps - API Key Management Across Multiple OBA Servers
 
