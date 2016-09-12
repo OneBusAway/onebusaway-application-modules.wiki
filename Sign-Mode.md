@@ -9,7 +9,7 @@ To use sign-mode, use the [standard web interface](https://github.com/OneBusAway
 http://your.host-name.com/where/standard/stop.action?id=X_Y
 ~~~
 
-To enable sign mode, simply replace the standard part of the URL with sign:
+To enable sign mode, simply replace the `standard` part of the URL with `sign`:
 ~~~
 http://your.host-name.com/where/sign/stop.action?id=X_Y
 ~~~
