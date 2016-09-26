@@ -32,4 +32,4 @@ To remove the alert, click the "Delete" link at the bottom of the service alert 
 
 Note that you'll have to repeat the above process for each machine if you're in a load-balanced environment with more than one onebusaway-webapp instance.
 
-**KNOWN ISSUES** - For some reason, route-specific alerts are not working (see [this discussion on the OBA dev list](https://groups.google.com/forum/#!topic/onebusaway-developers/PyLz6mw8C3I)).  Additionally, if you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
+**KNOWN ISSUES** - If you return to the "Service Alerts" main management page after creating a stop-specific alert, it will not appear in the list of current service alerts.  Also, do not enter text in more than one "Affects Clause" field, or no alert will be created.
