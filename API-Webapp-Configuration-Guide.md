@@ -68,6 +68,7 @@ For the official OBA mobile apps to work with your OneBusAway server, you must a
 * **Windows 8:** `693c0a55-9ef0-4302-8bc3-f9b2db93e124`
 * **Fire Phone:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=` (same as Android)
 * **Alexa (for Amazon Echo, etc.):** `e5c0e97a-729d-4fdb-a3ca-2fccb20ac3ab`
+* **Pebble smart watch:** `48d59e79-ed33-4be0-9db3-912f8f521fec`
 
 **NOTE:** If you're testing the Windows Phone app key with your OBA API from a browser, note that the key contains two reserved characters ("+" and "/") that need to be [encoded to form a valid URL](http://www.blooberry.com/indexdot/html/topics/urlencoding.htm).  Here's the encoded key - `v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk%3Dc3BoZW5yeUBnbWFpbC5jb20%3D=` - so a sample test request URL would be: `http://api.tampa.onebusaway.org/api/api/where/agencies-with-coverage.json?key=v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk%3Dc3BoZW5yeUBnbWFpbC5jb20%3D=`
 
