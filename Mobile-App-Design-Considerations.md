@@ -7,6 +7,7 @@ Before you start your own app, check out the existing open-source OneBusAway (OB
  * [Windows 8](http://apps.microsoft.com/windows/en-US/app/onebusaway/9210f431-94f5-4bfa-8d0f-4a948d7fceb7) - Contact the developers at windows-app@onebusaway.org
  * [Amazon Fire Phone app (based on OneBusAway Android)](https://github.com/OneBusAway/onebusaway-android) - Contact the developers at android-app@onebusaway.org
  * [Alexa skill](https://github.com/OneBusAway/onebusaway-alexa) - Contact the developers at alexa@onebusaway.org.
+* [Pebble Smartwatch](https://github.com/OneBusAway/onebusaway-pebbletime) - Contact the developers at pebble@onebusaway.org.
 
 You may want to contact the developers to see if you can pitch in to add new features to the existing apps.  Or, create a new OBA app for a new platform!
 
@@ -22,6 +23,7 @@ Then, for the existing OBA mobile apps to work with your OneBusAway server, you 
 * **Windows 8:** `693c0a55-9ef0-4302-8bc3-f9b2db93e124`
 * **Fire Phone:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=` (same as Android)
 * **Alexa (for Amazon Echo, etc.):** `e5c0e97a-729d-4fdb-a3ca-2fccb20ac3ab`
+* **Pebble Smartwatch:** `48d59e79-ed33-4be0-9db3-912f8f521fec`
 
 **NOTE:** If you're testing the Windows Phone key with your OBA API from a browser, note that the key contains two reserved characters ("+" and "/") that need to be [encoded to form a valid URL](http://www.blooberry.com/indexdot/html/topics/urlencoding.htm).  Here's the encoded key - `v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk%3Dc3BoZW5yeUBnbWFpbC5jb20%3D=` - so a sample URL would be: `http://api.tampa.onebusaway.org/api/api/where/agencies-with-coverage.json?key=v1_C5%2Baiesgg8DxpmG1yS2F%2Fpj2zHk%3Dc3BoZW5yeUBnbWFpbC5jb20%3D=`
 
