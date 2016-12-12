@@ -15,7 +15,7 @@ You may want to contact the developers to see if you can pitch in to add new fea
 
 First, check out the [multi-region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) to learn how to easily make the OneBusAway mobile apps available in your city.
 
-Then, for the existing OBA mobile apps to work with your OneBusAway server, you must [add the following keys to the data-sources.xml file](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) for the onebusaway-api-webapp:
+Then, for the existing OBA mobile apps to work with your OneBusAway server, you must [add the following keys to the data-sources.xml file](https://github.com/OneBusAway/onebusaway-application-modules/wiki/API-Webapp-Configuration-Guide) for the onebusaway-api-webapp (or using an admin web interface):
 
 * **Android:** `v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=`
 * **iPhone:** `org.onebusaway.iphone`
