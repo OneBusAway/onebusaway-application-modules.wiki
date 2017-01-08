@@ -13,7 +13,7 @@ $ mvn clean install
 * Build a Transit Data Federated Bundle using the same version of onebusaway-transit-data-builder as onebusaway-enterprise-acta-webapp.  See instructions elsewhere on this wiki. 
 * deploy onebusaway-transit-data-federation-webapp to tomcat
 ```
-
+$ sudo mkdir /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp && sudo unzip onebusaway-transit-data-federation-webapp/target/onebusaway-transit-data-federation-webapp.war -d /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp
 ```
 * edit data-sources to reflect your data sources
 ```
