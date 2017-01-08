@@ -5,9 +5,16 @@ This page documents how to do a minimal deploy of the onebusaway-enterprise-acta
 * Build the project
 ``` 
 // example commands to follow
+// this will be from onebusaway repo shortly -- still some issues to sort out
+$ git clone git@github.com:camsys/onebusaway-application-modules oba-app-mods
+$ git checkout unified
+$ mvn clean install 
 ```
-* Build a Transit Data Federated Bundle using the same version of onebusaway-transit-data-builder as onebusaway-enterprise-acta-webapp.  See instructions elsewhere on this wiki
+* Build a Transit Data Federated Bundle using the same version of onebusaway-transit-data-builder as onebusaway-enterprise-acta-webapp.  See instructions elsewhere on this wiki. 
 * deploy onebusaway-transit-data-federation-webapp to tomcat
+```
+
+```
 * edit data-sources to reflect your data sources
 ```
 // example to follow
