@@ -30,7 +30,8 @@ $ sudo mkdir /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp 
     <property name="order" value="-2" />
     <property name="properties">
       <props>
-        <prop key="bundlePath">/var/lib/obanyc/no-such-dir</prop>
+        <!-- this property is deprecated, use bundleStoreRoot now -->
+        <prop key="bundlePath">/var/lib/oba/no-such-dir</prop>
       </props>
     </property>
   </bean>
@@ -119,7 +120,6 @@ $ sudo mkdir /var/lib/tomcat7/webapps/ROOT && sudo unzip  onebusaway-api-webapp/
 ```
 * edit data-sources to reflect the path above and any additional configuration (geocoders, service area, etc)
 ```
-<!-- todo a bean definition is missing here somehwere -->
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:aop="http://www.springframework.org/schema/aop" xmlns:context="http://www.springframework.org/schema/context" xmlns:jee="http://www.springframework.org/schema/jee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.0.xsd         http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.0.xsd         http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop-3.0.xsd         http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee-3.0.xsd">
   <bean id="transitDataService" class="org.springframework.remoting.caucho.HessianProxyFactoryBean">
