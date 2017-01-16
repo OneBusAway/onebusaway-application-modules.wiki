@@ -116,7 +116,7 @@ $ sudo mkdir /var/lib/tomcat7/webapps/onebusaway-api-webapp && sudo unzip  onebu
 * verify deployment:  go to [http://localhost:8080/onebusaway-api-webapp/api/where/config.json?key=TEST](http://localhost:8080/onebusaway-api-webapp/api/where/config.json?key=TEST) and ensure the api returns with valid JSON
 * deploy onebusaway-enterprise-acta-webapp to tomcat
 ```
-$ sudo mkdir /var/lib/tomcat7/webapps/ROOT && sudo unzip  onebusaway-api-webapp/target/onebusaway-api-webapp.war -d /var/lib/tomcat7/webapps/ROOT 
+$ sudo mkdir /var/lib/tomcat7/webapps/ROOT && sudo unzip  onebusaway-enterprise-acta-webapp/target/onebusaway-enterprise-acta-webapp.war -d /var/lib/tomcat7/webapps/ROOT 
 ```
 * edit data-sources to reflect the path above and any additional configuration (geocoders, service area, etc)
 ```
