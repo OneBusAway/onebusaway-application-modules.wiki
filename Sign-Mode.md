@@ -14,6 +14,12 @@ To enable sign mode, simply replace the `standard` part of the URL with `sign`:
 http://your.host-name.com/where/sign/stop.action?id=X_Y
 ~~~
 
+For example:
+
+~~~
+http://tampa.onebusaway.org/where/sign/stop.action?id=Hillsborough%20Area%20Regional%20Transit_6497
+~~~
+
 There are a number of parameters you can add to the URL to tweak the behavior of the sign:
 
 * title=... - By default, the sign uses the current stop name as a title. This option allows you to override the title.
