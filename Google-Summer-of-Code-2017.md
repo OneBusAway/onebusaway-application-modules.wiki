@@ -1,0 +1,19 @@
+## Integration of Bikeshare Information into an Open-source Transportation App
+
+The [General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/reference/) has revolutionized multi-modal information and open transit data. Started as a simple way to represent fixed route transit systems by TriMet in Portland, Oregon and Google in 2005, GTFS data is now shared publicly by over 1,500 transit agencies worldwide, according to [Transitland](https://transit.land/feed-registry/).
+
+There are exciting new developments in the world of bike share that could potentially mirror the success of the GTFS data format.  The [General Bikeshare Feed Specification (GBFS)](https://github.com/NABSA/gbfs) was launched by the North American Bikeshare Association (NABSA) in 2016 as a standardized way for apps to access information about the availability and location of rental bikes, as well as the capacity of racks where bikes can be returned.
+
+However, unlike the launch of the GTFS format, there currently aren't any open-source tools or projects that demonstrate how GBFS data can be consumed and visualized in a mobile app.
+
+This Google Summer of Code project will help accelerate the adoption and utilization of the GBFS format by implementing open-source tools to consume the data format and visualize it in an existing open-source transportation app:
+1. Integrate GBFS data in OpenTripPlanner - This project will build upon [some existing preliminary work](https://github.com/opentripplanner/OpenTripPlanner/pull/2315) by the Center for Urban Transportation Research to add support to consume GBFS data in the OpenTripPlanner project and make it available via the OpenTripPlanner REST API.  This step is important as it allows mobile apps to request bikes and hubs in a particular geographic region (vs. all bikes in a city, which is supplied by GBFS).
+1. Visualize GBFS data in the OneBusAway mobile app - The [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android) open-source app already has basic support for trip planning via an OpenTripPlanner server.  This project would integrate bikeshare data by pulling the data from OpenTripPlanner and displaying on the map in the app.  Currently only transit trip plans are supported in OneBusAway - this project would also extend trip planning support to include bike/bikeshare.
+
+Expected skillset for a student working on this project includes:
+
+* Java (Android is a bonus)
+* Maven
+* Git (and preferably Github)
+
+Questions about this project should be directed to the [onebusaway-developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) or the [OneBusAway Slack Group](https://onebusaway.herokuapp.com/), and specifically the `#gsoc-2017` channel.
