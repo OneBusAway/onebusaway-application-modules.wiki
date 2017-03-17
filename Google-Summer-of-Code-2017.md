@@ -12,7 +12,7 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
 
 Expected skillset for a student working on this project includes:
 
-* Java (Android is a bonus)
+* Java (Android is preferred)
 * Maven
 * Git (and preferably Github)
 
