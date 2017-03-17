@@ -13,7 +13,7 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
 Expected skillset for a student working on this project includes:
 
 * Java (Android is preferred)
-* Maven
-* Git (and preferably Github)
+* [Maven](https://maven.apache.org/)
+* [Git](https://git-scm.com/) (and preferably Github)
 
 Questions about this project should be directed to the [onebusaway-developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) or the [OneBusAway Slack Group](https://onebusaway.herokuapp.com/), and specifically the `#gsoc-2017` channel.
