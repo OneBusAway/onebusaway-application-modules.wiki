@@ -25,7 +25,7 @@ Expected completed coursework includes typical introductory Computer Science cla
 Mentors for this project are:
 
 * [Sean J. Barbeau, Ph.D.](https://twitter.com/sjbarbeau) - Center for Urban Transportation Research @ University of South Florida
-* [Sean Crudden](https://www.linkedin.com/in/sean-%C3%B3g-crudden-7ab10b9/) - Irish Rail
+* [Sean Óg Crudden](https://www.linkedin.com/in/sean-%C3%B3g-crudden-7ab10b9/) - Irish Rail
 * [Stefan Steiniger](https://www.linkedin.com/in/stefan-steiniger-8749753/) - Pontificia Universidad Católica de Chile
 * [Aaron Brethorst](https://twitter.com/aaronbrethorst) - OneBusAway Open-source Project
 
