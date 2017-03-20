@@ -16,4 +16,17 @@ Expected skillset for a student working on this project includes:
 * [Maven](https://maven.apache.org/)
 * [Git](https://git-scm.com/) (and preferably Github)
 
+Expected completed coursework includes:
+
+* Data structures
+* Object-oriented programming
+* Introduction to algorithms
+
+Mentors for this project are:
+
+* [Sean J. Barbeau, Ph.D.](https://twitter.com/sjbarbeau) - Center for Urban Transportation Research @ University of South Florida
+* [Sean Crudden](https://www.linkedin.com/in/sean-%C3%B3g-crudden-7ab10b9/) - Irish Rail
+* [Stefan Steiniger](https://www.linkedin.com/in/stefan-steiniger-8749753/) - Pontificia Universidad Católica de Chile
+* [Aaron Brethorst](https://twitter.com/aaronbrethorst) - OneBusAway Open-source Project
+
 Questions about this project should be directed to the [onebusaway-developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) or the [OneBusAway Slack Group](https://onebusaway.herokuapp.com/), and specifically the `#gsoc-2017` channel.
