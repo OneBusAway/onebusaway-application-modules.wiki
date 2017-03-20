@@ -16,7 +16,7 @@ Expected skillset for a student working on this project includes:
 * [Maven](https://maven.apache.org/)
 * [Git](https://git-scm.com/) (and preferably Github)
 
-Expected completed coursework includes:
+Expected completed coursework includes typical introductory Computer Science classes, for example:
 
 * Data structures
 * Object-oriented programming
