@@ -55,7 +55,7 @@ Note: my city almost always has bad gtfs data and that gave a major headache tro
 
 ### Common problems building bundle
 
-If you get a "InvalidStopToShapeMappingException" during graph building, there are likely issues with your GTFS data.  See the [Stop to Shape Matching page] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for help.
+If you get a "InvalidStopToShapeMappingException" during graph building, there are likely issues with your GTFS data.  See the [Stop to Shape Matching page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Stop-to-Shape-Matching) for help.
 
 See the [Transit Data Bundle Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide) for further details on bundle building.
 
