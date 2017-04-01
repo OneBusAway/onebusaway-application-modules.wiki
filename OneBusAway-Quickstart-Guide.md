@@ -40,6 +40,7 @@ We provide a simple wizard to help you configure and run the OneBusAway quick-st
 ![OneBusAway QuickStart wizard opening screenshot](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/QuickStartGui.png)
 
 **NOTE:** You may need to run the OneBusAway quick-start GUI from the command-line if you want to pass additional options to java, like specifying more memory or server optimization:
+
 ~~~
 java -Xmx1G -server -jar onebusaway-quickstart-assembly.war 
 ~~~
@@ -55,7 +56,7 @@ java -Xmx1G -server -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.
 To run the application suite:
 
 ~~~
-java -jar onebusaway-quickstart-assembly-1.1.13.war \
+java -jar onebusaway-quickstart-assembly-1.1.16.war \
  -webapp \
  -gtfsRealtimeAlertsUrl=http://api.bart.gov/gtfsrt/alerts.aspx \
  -gtfsRealtimeTripUpdatesUrl=http://api.bart.gov/gtfsrt/tripupdate.aspx \
@@ -63,6 +64,13 @@ java -jar onebusaway-quickstart-assembly-1.1.13.war \
 ~~~
 
 This specifies that GTFS-realtime alerts and trip-updates should be pulled from the BART GTFS-realtime feeds.  If everything goes well, you can now start making calls to the [OneBusAway REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html), which is discussed below.
+
+By default the server will start on port `8080`.  If you'd like to change this, you can use the `-port=XX` command line parameter, like:
+
+~~~
+java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api
+-webapp.war -webapp bundle -port=80
+~~~
 
 ## Testing the REST API
 
