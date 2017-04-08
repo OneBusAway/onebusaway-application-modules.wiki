@@ -1,1 +1,3 @@
-Moved to https://github.com/OneBusAway/onebusaway-application-modules.
+Welcome to OneBusAway!  
+
+The main landing page has moved to https://github.com/OneBusAway/onebusaway-application-modules.
