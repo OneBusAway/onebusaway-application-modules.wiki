@@ -12,7 +12,7 @@ Read on for more details.
 
 ## Technologies Used
 
-We make heavy use of [Hibernate] (http://hibernate.org/) for database persistence and [Spring](http://static.springsource.org/spring/docs/2.5.x/reference/) for configuring and wiring up our application modules.  As a general strategy, we'll be using Spring to define the various beans that will instantiate our Hibernate SessionFactory that will eventually be auto-injected into our service implementation classes requiring database access.
+We make heavy use of [Hibernate](http://hibernate.org/) for database persistence and [Spring](http://static.springsource.org/spring/docs/2.5.x/reference/) for configuring and wiring up our application modules.  As a general strategy, we'll be using Spring to define the various beans that will instantiate our Hibernate SessionFactory that will eventually be auto-injected into our service implementation classes requiring database access.
 
 ## Shared Hibernate Configuration
 
