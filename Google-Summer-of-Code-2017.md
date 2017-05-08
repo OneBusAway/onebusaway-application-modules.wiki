@@ -21,8 +21,10 @@ Resources:
     * GBFS specification - https://github.com/NABSA/gbfs/blob/master/gbfs.md
     * Directory of all known GBFS feeds - https://github.com/NABSA/gbfs/blob/master/systems.csv
     * Example [bikeshare layer](https://maps.usf.edu/#layers/bike_stations) in the USF Maps App for floating bikes in Tampa, FL on USF Tampa campus
+    * [Proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to GBFS spec to rent a specific bike
 
 * OBA Android
+    * Existing Github issue for [adding bikeshare](https://github.com/OneBusAway/onebusaway-android/issues/402) to OBA Android
     * Configuring OBA Android for [your own OBA and OTP servers](https://github.com/OneBusAway/onebusaway-android/blob/master/CUSTOM_SERVERS.md)
 
 Expected skillset for a student working on this project includes:
