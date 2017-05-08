@@ -7,15 +7,23 @@ There are exciting new developments in the world of bike share that could potent
 However, unlike the launch of the GTFS format, there currently aren't any open-source tools or projects that demonstrate how GBFS data can be consumed and visualized in a mobile app.
 
 This Google Summer of Code project will help accelerate the adoption and utilization of the GBFS format by implementing open-source tools to consume the data format and visualize it in an existing open-source transportation app:
-1. Integrate GBFS data in OpenTripPlanner - This task will add support to consume GBFS data in the OpenTripPlanner project and make it available via the OpenTripPlanner REST API.  This step is important as it allows mobile apps to request bikes and hubs in a particular geographic region (vs. all bikes in a city, which is supplied by GBFS).  The team will also need to coordinate with the team that TriMet is leading for their [Mobility On Demand Sandbox project](https://trimet.org/mod/#partnerships), as the integration of GBFS into OTP is also part of their roadmap. David Emory from Conveyal has implemented GBFS support as part of the TriMet project in [this branch](https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs). The Center for Urban Transportation Research at USF did [some existing preliminary work](https://github.com/opentripplanner/OpenTripPlanner/pull/2315) on GBFS.  However, at this point the above Conveyal branch should take priority.
+1. **Integrate GBFS data in OpenTripPlanner** - This task will add support to consume GBFS data in the OpenTripPlanner project and make it available via the OpenTripPlanner REST API.  This step is important as it allows mobile apps to request bikes and hubs in a particular geographic region (vs. all bikes in a city, which is supplied by GBFS).  The team will also need to coordinate with the team that TriMet is leading for their [Mobility On Demand Sandbox project](https://trimet.org/mod/#partnerships), as the integration of GBFS into OTP is also part of their roadmap. David Emory from Conveyal has implemented GBFS support as part of the TriMet project in [this branch](https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs). The Center for Urban Transportation Research at USF did [some existing preliminary work](https://github.com/opentripplanner/OpenTripPlanner/pull/2315) on GBFS.  However, at this point the above Conveyal branch should take priority.
     * Set up OpenTripPlanner [GBFS branch](https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs) with two different systems from the [GBFS directory](https://github.com/NABSA/gbfs/blob/master/systems.csv).  We should choose one floating bike-based rental system (I'd suggest [USF Share-A-Bull](https://github.com/NABSA/gbfs/blob/master/systems.csv#L48) in Tampa, FL) as well as a rack-based bike rental system.
     * Review existing [real-time configuration documentation for OTP](http://opentripplanner.readthedocs.io/en/latest/Configuration/#real-time-data).  Create step-by-step documentation for setting up and configuring a GBFS system with OpenTripPlanner, building on the existing documentation.
-1. Visualize GBFS data in the OneBusAway mobile app - The [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android) open-source app already has basic support for trip planning via an OpenTripPlanner server.  This project would integrate bikeshare data by pulling the data from OpenTripPlanner and displaying on the map in the app.  Currently only transit trip plans are supported in OneBusAway - this project would also extend trip planning support to include bike/bikeshare.
+1. **Visualize GBFS data in the OneBusAway mobile app** - The [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android) open-source app already has basic support for trip planning via an OpenTripPlanner server.  This project would integrate bikeshare data by pulling the data from OpenTripPlanner and displaying on the map in the app.  Currently only transit trip plans are supported in OneBusAway - this project would also extend trip planning support to include bike/bikeshare.
+    * Review [OBA Android Github issue for GBFS support](https://github.com/OneBusAway/onebusaway-android/issues/402)
+    * Implement a default layer for floating bikes and zones in OBA Android
+    * Add bikeshare as a mode in trip planning for OBA Android
 
 Resources:
+
 * GBFS
     * GBFS specification - https://github.com/NABSA/gbfs/blob/master/gbfs.md
     * Directory of all known GBFS feeds - https://github.com/NABSA/gbfs/blob/master/systems.csv
+    * Example [bikeshare layer](https://maps.usf.edu/#layers/bike_stations) in the USF Maps App for floating bikes in Tampa, FL on USF Tampa campus
+
+* OBA Android
+    * Configuring OBA Android for [your own OBA and OTP servers](https://github.com/OneBusAway/onebusaway-android/blob/master/CUSTOM_SERVERS.md)
 
 Expected skillset for a student working on this project includes:
 
