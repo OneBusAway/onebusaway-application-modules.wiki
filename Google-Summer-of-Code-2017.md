@@ -12,7 +12,7 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
     * Review existing [real-time configuration documentation for OTP](http://opentripplanner.readthedocs.io/en/latest/Configuration/#real-time-data).  Create step-by-step documentation for setting up and configuring a GBFS system with OpenTripPlanner, building on the existing documentation.
 1. **Visualize bikeshare data in the OneBusAway mobile app** - The [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android) open-source app already has basic support for trip planning via an OpenTripPlanner server.  This project would integrate bikeshare data by pulling the data from OpenTripPlanner and displaying on the map in the app.  Currently only transit trip plans are supported in OneBusAway - this project would also extend trip planning support to include bike/bikeshare.
     * Review [OBA Android Github issue for bikeshare support](https://github.com/OneBusAway/onebusaway-android/issues/402)
-    * Implement a default layer for floating bikes and zones in OBA Android
+    * Implement a default layer for floating bikes and zones/racks in OBA Android
     * Add bikeshare as a mode in trip planning for OBA Android - Check out [OpenTripPlanner Android](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android) to see how this is implemented.
     * Support deep-linking to rent a specific bike - requires [proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to be implemented by vendor
 
