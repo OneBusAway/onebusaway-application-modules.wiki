@@ -50,4 +50,4 @@ Mentors for this project are:
 * [Stefan Steiniger](https://www.linkedin.com/in/stefan-steiniger-8749753/) - Pontificia Universidad Católica de Chile
 * [Aaron Brethorst](https://twitter.com/aaronbrethorst) - OneBusAway Open-source Project
 
-Questions about this project should be directed to the [onebusaway-developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) or the [OneBusAway Slack Group](https://onebusaway.herokuapp.com/) (and specifically the `#gsoc-2017` channel).
+Questions about this project should be directed to the [onebusaway-developers group](https://groups.google.com/forum/#!forum/onebusaway-developers) or the [OneBusAway Slack Group](https://onebusaway.herokuapp.com/) (and specifically the `#gsoc-2017` channel).  Questions specific to OpenTripPlanner are best directed to the [OpenTripPlanner Developers Group](https://groups.google.com/forum/#!topic/opentripplanner-dev).
