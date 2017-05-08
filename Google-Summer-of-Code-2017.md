@@ -14,6 +14,7 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
     * Review [OBA Android Github issue for GBFS support](https://github.com/OneBusAway/onebusaway-android/issues/402)
     * Implement a default layer for floating bikes and zones in OBA Android
     * Add bikeshare as a mode in trip planning for OBA Android
+    * Support deep-linking to rent a specific bike - requires [proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to be implemented by vendor
 
 Resources:
 
