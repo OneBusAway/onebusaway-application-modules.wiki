@@ -23,6 +23,7 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
     * Directory of all known GBFS feeds - https://github.com/NABSA/gbfs/blob/master/systems.csv
     * Example [bikeshare layer](https://maps.usf.edu/#layers/bike_stations) in the USF Maps App for floating bikes in Tampa, FL on USF Tampa campus
     * [Proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to GBFS spec to rent a specific bike
+    * TriMet dev server for OTP Bikeshare API endpoint - http://trimet.dev.conveyal.com:8001/otp/routers/default/bike_rental
 
 * OBA Android
     * Existing Github issue for [adding bikeshare](https://github.com/OneBusAway/onebusaway-android/issues/402) to OBA Android
