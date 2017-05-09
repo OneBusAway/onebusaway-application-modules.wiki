@@ -24,11 +24,11 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
     * Example [bikeshare layer](https://maps.usf.edu/#layers/bike_stations) in the USF Maps App for floating bikes in Tampa, FL on USF Tampa campus
     * [Proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to GBFS spec to rent a specific bike
 
-* **OpenTripPlanner server**
-    * TriMet/Conveyal GBFS implementation branch - https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs
-    * TriMet/Conveyal dev server with OTP Bikeshare API endpoint (this OTP server is consuming the [Biketown GBFS API](https://github.com/NABSA/gbfs/blob/master/systems.csv#L12)) - http://trimet.dev.conveyal.com:8001/otp/routers/default/bike_rental
-    * TriMet/Conveyal OTP server with bikeshare UI - http://trimet-mod-dev.conveyal.com/
-    * TriMet/Conveyal software that is used for the above OTP server with bikeshare UI - combination of [otp-react-redux](https://github.com/opentripplanner/otp-react-redux/tree/bikeshare-overlay) and [trimet-mod-otp](https://github.com/conveyal/trimet-mod-otp).
+* **Conveyal/TriMet OpenTripPlanner GBFS integration with OTP**
+    * GBFS implementation branch - https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs
+    * Dev server with OTP Bikeshare API endpoint (this OTP server is consuming the [Biketown GBFS API](https://github.com/NABSA/gbfs/blob/master/systems.csv#L12)) - http://trimet.dev.conveyal.com:8001/otp/routers/default/bike_rental
+    * Dev server with bikeshare UI - http://trimet-mod-dev.conveyal.com/
+    * Software that is used for the above OTP server with bikeshare UI - combination of [otp-react-redux](https://github.com/opentripplanner/otp-react-redux/tree/bikeshare-overlay) and [trimet-mod-otp](https://github.com/conveyal/trimet-mod-otp).
 
 * **OBA Android**
     * Existing Github issue for [adding bikeshare](https://github.com/OneBusAway/onebusaway-android/issues/402) to OBA Android
