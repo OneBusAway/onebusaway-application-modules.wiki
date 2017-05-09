@@ -26,7 +26,7 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
 
 * **Conveyal/TriMet OpenTripPlanner GBFS integration with OTP**
     * GBFS implementation branch - https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs
-    * Dev server with OTP Bikeshare API endpoint (this OTP server is consuming the [Biketown GBFS API](https://github.com/NABSA/gbfs/blob/master/systems.csv#L12)) - http://trimet.dev.conveyal.com:8001/otp/routers/default/bike_rental
+    * Dev server with OTP Bikeshare API endpoint (this OTP server is consuming the Portland [Biketown GBFS API](https://github.com/NABSA/gbfs/blob/master/systems.csv#L12)) - http://trimet.dev.conveyal.com:8001/otp/routers/default/bike_rental
     * Dev server with bikeshare UI - http://trimet-mod-dev.conveyal.com/
     * Software that is used for the above OTP server with bikeshare UI - combination of [otp-react-redux](https://github.com/opentripplanner/otp-react-redux/tree/bikeshare-overlay) and [trimet-mod-otp](https://github.com/conveyal/trimet-mod-otp).
 
