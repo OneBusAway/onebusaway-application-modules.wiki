@@ -23,7 +23,6 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
     * Directory of all known GBFS feeds - https://github.com/NABSA/gbfs/blob/master/systems.csv
     * Example [bikeshare layer](https://maps.usf.edu/#layers/bike_stations) in the USF Maps App for floating bikes in Tampa, FL on USF Tampa campus
     * [Proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to GBFS spec to rent a specific bike
-    * 
 
 * OpenTripPlanner server
     * TriMet/Conveyal GBFS implementation branch - https://github.com/opentripplanner/OpenTripPlanner/tree/gbfs
