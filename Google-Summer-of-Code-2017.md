@@ -6,7 +6,7 @@ There are exciting new developments in the world of bike share that could potent
 
 However, unlike the launch of the GTFS format, there currently aren't any open-source tools or projects that demonstrate how GBFS data can be consumed and visualized in a mobile app.
 
-This Google Summer of Code project will help accelerate the adoption and utilization of the GBFS format by implementing open-source tools to consume the data format and visualize it in an existing open-source transportation app.  We plan to use OpenTripPlanner to consume a GBFS feed, and then share that data with the OneBusAway open-source apps - a sample architecture diagram for this is below ([source Google Drawing](https://docs.google.com/drawings/d/1JR7Xvzoh6FE9bNW38G3JWMliFQHNdUpE4zfHQWD8Kig/edit?usp=sharing)):
+This Google Summer of Code project will help accelerate the adoption and utilization of the GBFS format by implementing open-source tools to consume the data format and visualize it in an existing open-source transportation app.  We plan to use OpenTripPlanner to consume a GBFS feed, and then share that data with the OneBusAway open-source apps - a sample architecture diagram to support the map layer of bikeshare info in OBA is below ([source Google Drawing](https://docs.google.com/drawings/d/1JR7Xvzoh6FE9bNW38G3JWMliFQHNdUpE4zfHQWD8Kig/edit?usp=sharing)):
 
 ![image](https://docs.google.com/drawings/d/1JR7Xvzoh6FE9bNW38G3JWMliFQHNdUpE4zfHQWD8Kig/pub?w=755&h=266)
 
