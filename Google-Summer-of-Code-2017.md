@@ -42,9 +42,10 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
 * **OBA Android**
     * Existing Github issue for [adding bikeshare](https://github.com/OneBusAway/onebusaway-android/issues/402) to OBA Android
     * Configuring OBA Android for [your own OBA and OTP servers](https://github.com/OneBusAway/onebusaway-android/blob/master/CUSTOM_SERVERS.md)
+    * We use [Jackson](https://github.com/FasterXML/jackson) and the [OTP POJOs library project](https://github.com/CUTR-at-USF/opentripplanner-pojos/wiki) communicate with OTP server via data-binding
 
 * **[OpenTripPlanner Android](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android)**
-    * Has existing bikeshare support.  Take a look at this for how we might integrate bikeshare into trip planning.
+    * Has existing bikeshare support.  Take a look at this for how we might integrate bikeshare into trip planning UX.
 
 Expected skillset for a student working on this project includes:
 
