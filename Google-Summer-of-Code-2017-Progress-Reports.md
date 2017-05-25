@@ -1,6 +1,4 @@
-#Progress reports
-
-###Week 1 (TBD)
+### Week 1 (Dates)
 
 **1. What do I have completed this week?'**
 
