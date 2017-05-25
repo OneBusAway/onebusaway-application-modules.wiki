@@ -2,7 +2,7 @@
 
 **1. What do I have completed this week?**
 
-TBD
+* TBD
 
 **2. What am I going to achieve for next week?**
 * TBD
