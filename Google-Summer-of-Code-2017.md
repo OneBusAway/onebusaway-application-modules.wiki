@@ -22,6 +22,10 @@ This Google Summer of Code project will help accelerate the adoption and utiliza
     * Add bikeshare as a mode in trip planning for OBA Android - Check out [OpenTripPlanner Android](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android) to see how this is implemented.
     * Support deep-linking to rent a specific bike - requires [proposal for adding deep links](https://github.com/NABSA/gbfs/pull/25) to be implemented by GBFS vendor/operator
 
+### Progress Reports
+
+See the [Weekly Progress Reports page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Google-Summer-of-Code-2017-Progress-Reports)
+
 ### Resources
 
 * **GBFS**
