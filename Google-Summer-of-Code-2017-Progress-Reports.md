@@ -1,3 +1,7 @@
+## Project Description
+
+See the [Project Description Page](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Google-Summer-of-Code-2017)
+
 ## Timeline
 | Period        | Activity           | Status  |
 | ------------- |:------------- | ----- |
