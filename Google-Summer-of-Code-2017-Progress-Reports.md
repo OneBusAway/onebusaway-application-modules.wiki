@@ -5,8 +5,8 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 ## Timeline
 | Week | Period        | Activity           | Status  |
 | ---- | ------------- |:------------- | ----- |
-|      | Community bonding 	| Setup development environment for OpenTripPlanner and OneBusAway. | |
-| 1    | MAY 30 - JUNE 2	| Integrate Portland (rack-based bike rental system)  and Tampa (floating bike-based rental system) GBFS feeds into OTP | |
+|      | Community bonding 	| Setup development environment for OpenTripPlanner and OneBusAway. | DONE |
+| 1    | MAY 30 - JUNE 2	| Integrate Portland (rack-based bike rental system)  and Tampa (floating bike-based rental system) GBFS feeds into OTP | DONE |
 | 2    | JUNE 5 - 9   	| Review and publish GBFS documentation for OTP	| |
 | 3    | JUNE 12 - 16	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | |
 | 4    | JUNE 17 - 23	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | |
@@ -38,14 +38,23 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 
 ## Weekly Reports
 
-### Week 1 (X to Y)
+### Week 1 (May 30 to Jun 4)
 
 **1. What do I have completed this week?**
 
-* TBD
+* Set up OpenTripPlanner GBFS branch with two different systems from the GBFS directory: 
+    * A floating bike-based rental system (USF Share-A-Bull in Tampa, FL) 
+    * A rack-based bike rental system (BIKETOWN in Portland, OR)
+* Updated OTP (OpenTripPlanner) documentation about GBFS
+* Investigated if OTP bike rental API endpoint supports a bounding box as a parameter and found that it is already implemented.
+* Requested and received access to TriMet's Mod Slack project to interact with the responsible for the implementation of GBFS in OTP in order to update the bike rental API endpoint
+* Studied how the map view is implemented in OBA (OneBusAway)
+* Started to implement the next task: Implement a default layer for floating bikes and zones/racks in OBA Android
 
 **2. What am I going to achieve for next week?**
-* TBD
+* Finish implementing a default layer for floating bikes and zones/racks in OBA Android
+* Update OTP bike rental API endpoint parameters documentation
+* Study the differences in implementation of the Google and Amazon OBA map view (seems that there are differences)
 
 **3. Is there any blocking issue?**
-* TBD
+* No blocking issues at the moment.
