@@ -55,6 +55,7 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 * Finish implementing a default layer for floating bikes and zones/racks in OBA Android
 * Update OTP bike rental API endpoint parameters documentation
 * Study the differences in implementation of the Google and Amazon OBA map view (seems that there are differences)
+* Create a Docker Image of OTP with the configured GBFS feeds 
 
 **3. Is there any blocking issue?**
 * No blocking issues at the moment.
