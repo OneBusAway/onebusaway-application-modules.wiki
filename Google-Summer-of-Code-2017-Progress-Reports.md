@@ -58,4 +58,4 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 * Create a Docker Image of OTP with the configured GBFS feeds 
 
 **3. Is there any blocking issue?**
-* No blocking issues at the moment.
+* Pull request to update documentation in the OTP repository failed because of [issue 2441](https://github.com/opentripplanner/OpenTripPlanner/pull/2441). I will have to understand how to solve the issue on the gbfs branch.
