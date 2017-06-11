@@ -75,7 +75,8 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 * Create a Docker Image of OTP with the configured GBFS feeds 
 
 **3. Is there any blocking issue?**
+
 There are no blocking issues, but including the bikes and stations in the default layer in OBA took longer than expected for various reasons: 
-    * I had to study how the Google Maps API work and how to add new markers to it
-    * I had to understand how the map overlays, controllers and other details in OBA are implemented
-    * I found issues with the communication from OBA with OTP when testing the Android app using a physical device. The problem is that my machine is not allowing connections from other devices (it is a Linux system and I am not familiar with how to change network configurations on it).After some investigation, I started using an Android emulator for the tests as it was taking too much time. I still have to allow connections from the physical device to speed up my tests.
+* I had to study how the Google Maps API work and how to add new markers to it
+* I had to understand how the map overlays, controllers and other details in OBA are implemented
+* I found issues with the communication from OBA with OTP when testing the Android app using a physical device. The problem is that my machine is not allowing connections from other devices (it is a Linux system and I am not familiar with how to change network configurations on it).After some investigation, I started using an Android emulator for the tests as it was taking too much time. I still have to allow connections from the physical device to speed up my tests.
