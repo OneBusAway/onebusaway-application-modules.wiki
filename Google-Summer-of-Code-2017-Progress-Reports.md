@@ -7,8 +7,8 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | ---- | ------------- |:------------- | ----- |
 |      | Community bonding 	| Setup development environment for OpenTripPlanner and OneBusAway. | DONE |
 | 1    | MAY 30 - JUNE 2	| Integrate Portland (rack-based bike rental system)  and Tampa (floating bike-based rental system) GBFS feeds into OTP | DONE |
-| 2    | JUNE 5 - 9   	| Review and publish GBFS documentation for OTP	| |
-| 3    | JUNE 12 - 16	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | |
+| 2    | JUNE 5 - 9   	| Review and publish GBFS documentation for OTP	| DONE |
+| 3    | JUNE 12 - 16	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | DONE |
 | 4    | JUNE 17 - 23	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | |
 | 5    | JUNE 24 - 30	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | |
 |      | First evaluation  	| | |
@@ -80,3 +80,22 @@ There are no blocking issues, but including the bikes and stations in the defaul
 * I had to study how the Google Maps API work and how to add new markers to it
 * I had to understand how the map overlays, controllers and other details in OBA are implemented
 * I found issues with the communication from OBA with OTP when testing the Android app using a physical device. The problem is that my machine is not allowing connections from other devices (it is a Linux system and I am not familiar with how to change network configurations on it).After some investigation, I started using an Android emulator for the tests as it was taking too much time. I still have to allow connections from the physical device to speed up my tests.
+
+### Week 3 (June 12 - June 18)
+**1. What do I have completed this week?**
+* Finished adding the bikeshare display on the main map of OBA.
+* Solved problem (with the help pf Sheldon A. Brown) with my development environment that did now allow my physical Android device to reach the OTP server on my laptop
+* Learned how to work with Docker
+* Created a Docker image of OTP with two GBFS feeds: 
+    * USF Share-A-Bull in Tampa, FL
+    * BIKETOWN in Portland, OR
+
+**2. What am I going to achieve for next week?**
+* Improve the bikeshare UI on the main map
+* Start working on the next task:
+    *Add bikeshare as a mode in trip planning for OBA Android
+* Update OTP bike rental API endpoint parameters documentation
+
+**3. Is there any blocking issue?**
+
+There are no issues at the moment.
