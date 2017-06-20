@@ -87,7 +87,7 @@ There are no blocking issues, but including the bikes and stations in the defaul
 * Solved problem (with the help pf Sheldon A. Brown) with my development environment that did now allow my physical Android device to reach the OTP server on my laptop
 * Learned how to work with Docker
 * Created a Docker image of OTP with two GBFS feeds: 
-    * USF Share-A-Bull in Tampa, FL
+    * Coast Bike Share in Tampa, FL
     * BIKETOWN in Portland, OR
 
 **2. What am I going to achieve for next week?**
