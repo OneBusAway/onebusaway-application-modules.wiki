@@ -99,3 +99,25 @@ There are no blocking issues, but including the bikes and stations in the defaul
 **3. Is there any blocking issue?**
 
 There are no issues at the moment.
+
+### Week 4 (June 19 - June 25)
+**1. What do I have completed this week?**
+- Studied two libraries [https://github.com/yavski/fab-speed-dial](https://github.com/yavski/fab-speed-dial) [https://github.com/markormesher/android-fab](https://github.com/markormesher/android-fab) to implement Floating Action Button Spped Dial [https://material.io/guidelines/components/buttons-floating-action-button.html#buttons-floating-action-button-transitions](https://material.io/guidelines/components/buttons-floating-action-button.html#buttons-floating-action-button-transitions) effect. Implemented it using [https://github.com/yavski/fab-speed-dial](https://github.com/yavski/fab-speed-dial) and removed the activation from the drawere menu. Later started changing the implementation to use option [https://github.com/markormesher/android-fab](https://github.com/markormesher/android-fab) as it seems to provide more control programmatically. I still have work to do on it.
+- As part of implementing the FAB on the previous item, I spent some time to make it move with the sliding panel that appears in the bottom. I run into an known issue [https://github.com/OneBusAway/onebusaway-android/issues/307](https://github.com/OneBusAway/onebusaway-android/issues/307) and tried to solve it, later I found out that I did not manage to solve it as I thought I did (see the comments on [https://github.com/OneBusAway/onebusaway-android/issues/307](https://github.com/OneBusAway/onebusaway-android/issues/307))
+- Changed the info window UI that appears when a bike marker is clicked to look more similar to other info windows in the system.
+- Configured an OTP server with a router in the tampa are with two GBFS sources and updated the docker image in [https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-309734510](https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-309734510)
+- Installed Inkscape [https://inkscape.org/en/](https://inkscape.org/en/) and learned some basics on how to use it and SVG files. Changed some existing icons using Inkscape for the bike markers.
+- Started to study OTP trip planning as part of the next task.
+- Had a hangouts meeting with mentors
+- Opened a work in progress pull request to get feedback on the code [https://github.com/OneBusAway/onebusaway-android/pull/776](https://github.com/OneBusAway/onebusaway-android/pull/776).
+
+**2. What am I going to achieve for next week?**
+- Complete the UI work
+- Correct the problems pointed out in the code revision
+- Start working on the next task:
+    - Add bikeshare as a mode in trip planning for OBA Android
+- Update the BikeRentalStation in OTP to include missing fields
+- Update OTP bike rental API endpoint parameters documentation
+
+**3. Is there any blocking issue?**
+- There are no issues at the moment.
