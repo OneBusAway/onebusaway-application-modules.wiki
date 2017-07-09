@@ -138,3 +138,15 @@ Worked to fix some of the code review problems and suggestions
 
 **3. Is there any blocking issue?**
 - When changing the library to handle the Speed Dial behavior on the Layers Floating Action Button, I run into an issue with the library that I still need to investigate more. The color of the Floating Action Button is different from the other Floating Action Button. I've opened an [issue at the library Github repository](https://github.com/markormesher/android-fab/issues/11) and will continue work to solve it.
+
+### Week 6 (July 3 - July 9)
+**1. What do I have completed this week?**
+- As I mentioned in the previous report, this week I had to attend the [Summer School in Scotland](https://www.cs.nuim.ie/courses/desem/summer-schools/summer-school-2017) and could not work on GSoC. My mentors are aware and I'll resume work this week.
+- Had the bi-weekly hangouts meeting with my mentors
+
+**2. What am I going to achieve for next week?**
+- Gracefully handle regions that don't have bikeshare information enabled on the server
+- Start working on the next task (Add bike as an option for on trip planning). I had planned to do this before, but could not finish everything else.
+
+**3. Is there any blocking issue?**
+- No blocking issues
