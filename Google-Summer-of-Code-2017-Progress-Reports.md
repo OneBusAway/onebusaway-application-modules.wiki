@@ -176,4 +176,14 @@ Worked to fix some of the code review problems and suggestions
 **3. Is there any blocking issue?**
 - No blocking issues
 
+### Week 8 (July 17 - July 23)
+**1. What do I have completed this week?**
+- We are working to release a beta version of OneBusAway for testing with support of bikeshare through GBFS on the main map view. In order to do this, I've worked to fix issues found by Sean (one of the mentors) in the implementation (see issues on comment [https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-315795640](https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-315795640))
+- Started working to add bikeshare as a trip planning option.
+
+**2. What am I going to achieve for next week?**
+- Continue working to add bike as an option for trip planning.
+
+**3. Is there any blocking issue?**
+- No blocking issues
 
