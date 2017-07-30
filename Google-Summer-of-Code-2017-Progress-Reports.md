@@ -193,8 +193,8 @@ Worked to fix some of the code review problems and suggestions
 - Started to study the deep-link to rent bike as documented in [https://github.com/NABSA/gbfs/pull/25] (https://github.com/NABSA/gbfs/pull/25)
 
 **2. What am I going to achieve for next week?**
-Continue working on the trip planning after getting feedback from mentors
-Continue working on deep-link to rent bikes 
+- Continue working on the trip planning after getting feedback from mentors
+- Continue working on deep-link to rent bikes 
 
 **3. Is there any blocking issue?**
 - No blocking issues
