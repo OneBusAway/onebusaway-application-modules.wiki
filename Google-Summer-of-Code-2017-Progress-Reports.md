@@ -13,9 +13,9 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | 5    | JUNE 24 - 30	  	| Implement a default layer for floating bikes and zones/racks in OBA Android | DONE |
 |      | First evaluation  	| | |
 | 6    | JULY 1 - 7	  	| [Summer School](https://www.cs.nuim.ie/courses/desem/summer-schools/summer-school-2017) | DONE |
-| 7    | JULY 8 - 14	  	| Add bikeshare as a mode in trip planning for OBA Android | |
-| 8    | JULY 15 - 21	  	| Add bikeshare as a mode in trip planning for OBA Android | |
-| 9    | JULY 22 - 28	  	| Add bikeshare as a mode in trip planning for OBA Android | |
+| 7    | JULY 8 - 14	  	| Add bikeshare as a mode in trip planning for OBA Android | DONE |
+| 8    | JULY 15 - 21	  	| Add bikeshare as a mode in trip planning for OBA Android | DONE |
+| 9    | JULY 22 - 28	  	| Add bikeshare as a mode in trip planning for OBA Android | DONE |
 |      | Second evaluation	|  | |
 | 10   | JUL 31 - AUGUST 4	| Support deep-linking to rent a specific bike  | |
 | 11   | AUGUST 7 - 11	  	| Support deep-linking to rent a specific bike 	| |
@@ -29,9 +29,9 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | MAY 10    | Mentors and student introduction. <br> Project briefing. | DONE |
 | MAY 25    | Student setup OTP  dev environment. <br> Next steps: Integrate GBFS feeds in OTP, setup OBA deve enrionment.| DONE |
 | JUNE 8    |  | CANCELLED |
-| JUNE 22   |  | |
-| JULY 6    |  | |
-| JULY 20   |  | |
+| JUNE 22   |  | DONE |
+| JULY 6    |  | DONE |
+| JULY 20   |  | DONE |
 | AUGUST 3  |  | |
 | AUGUST 17 |  | |
 | AUGUST 31 |  | |
@@ -187,3 +187,14 @@ Worked to fix some of the code review problems and suggestions
 **3. Is there any blocking issue?**
 - No blocking issues
 
+### Week 9 (July 24 - July 30)
+**1. What do I have completed this week?**
+- This week I have included bikeshare as an option on trip planning. The work was separated in a new branch [https://github.com/carvalhorr/onebusaway-android/commits/gbfs-tripplan] (https://github.com/carvalhorr/onebusaway-android/commits/gbfs-tripplan).
+- Started to study the deep-link to rent bike as documented in [https://github.com/NABSA/gbfs/pull/25] (https://github.com/NABSA/gbfs/pull/25)
+
+**2. What am I going to achieve for next week?**
+Continue working on the trip planning after getting feedback from mentors
+Continue working on deep-link to rent bikes 
+
+**3. Is there any blocking issue?**
+- No blocking issues
