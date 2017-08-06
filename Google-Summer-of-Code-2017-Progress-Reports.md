@@ -17,7 +17,7 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | 8    | JULY 15 - 21	  	| Add bikeshare as a mode in trip planning for OBA Android | DONE |
 | 9    | JULY 22 - 28	  	| Add bikeshare as a mode in trip planning for OBA Android | DONE |
 |      | Second evaluation	|  | |
-| 10   | JUL 31 - AUGUST 4	| Support deep-linking to rent a specific bike  | |
+| 10   | JUL 31 - AUGUST 4	| Support deep-linking to rent a specific bike  | DONE |
 | 11   | AUGUST 7 - 11	  	| Support deep-linking to rent a specific bike 	| |
 | 12   | AUGUST 14 - 18	| Support deep-linking to rent a specific bike 	| |
 | 13   | AUGUST 21 - 29	| Support deep-linking to rent a specific bike 	| |
@@ -32,7 +32,7 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | JUNE 22   |  | DONE |
 | JULY 6    |  | DONE |
 | JULY 20   |  | DONE |
-| AUGUST 3  |  | |
+| AUGUST 3  |  | DONE |
 | AUGUST 17 |  | |
 | AUGUST 31 |  | |
 
@@ -195,6 +195,17 @@ Worked to fix some of the code review problems and suggestions
 **2. What am I going to achieve for next week?**
 - Continue working on the trip planning after getting feedback from mentors
 - Continue working on deep-link to rent bikes 
+
+**3. Is there any blocking issue?**
+- No blocking issues
+
+### Week 10 (July 31 - Augsut 6)
+**1. What do I have completed this week?**
+- Finished adding bikeshare as  a trip planning option by fixing issues pointed by the mentors in [https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319763116](https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319763116)
+
+**2. What am I going to achieve for next week?**
+- Add deep-linking as explained in [https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319769864](https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319769864)
+- Release a test version of OBA Android
 
 **3. Is there any blocking issue?**
 - No blocking issues
