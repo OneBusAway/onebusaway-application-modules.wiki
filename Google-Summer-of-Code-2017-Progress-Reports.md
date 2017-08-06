@@ -199,7 +199,7 @@ Worked to fix some of the code review problems and suggestions
 **3. Is there any blocking issue?**
 - No blocking issues
 
-### Week 10 (July 31 - Augsut 6)
+### Week 10 (July 31 - August 6)
 **1. What do I have completed this week?**
 - Finished adding bikeshare as  a trip planning option by fixing issues pointed by the mentors in [https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319763116](https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319763116)
 
