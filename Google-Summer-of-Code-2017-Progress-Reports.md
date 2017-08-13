@@ -18,9 +18,9 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | 9    | JULY 22 - 28	  	| Add bikeshare as a mode in trip planning for OBA Android | DONE |
 |      | Second evaluation	|  | |
 | 10   | JUL 31 - AUGUST 4	| Support deep-linking to rent a specific bike  | DONE |
-| 11   | AUGUST 7 - 11	  	| Support deep-linking to rent a specific bike 	| |
-| 12   | AUGUST 14 - 18	| Support deep-linking to rent a specific bike 	| |
-| 13   | AUGUST 21 - 29	| Support deep-linking to rent a specific bike 	| |
+| 11   | AUGUST 7 - 11	  	| Support deep-linking to rent a specific bike 	| DONE |
+| 12   | AUGUST 14 - 18	| Bug fixes & UI test automation 	| |
+| 13   | AUGUST 21 - 29	| Bug fixes & UI test automation 	| |
 |      | Final evaluation 	|  | |
 
 ## Meetings
@@ -206,6 +206,18 @@ Worked to fix some of the code review problems and suggestions
 **2. What am I going to achieve for next week?**
 - Add deep-linking as explained in [https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319769864](https://github.com/OneBusAway/onebusaway-android/issues/402#issuecomment-319769864)
 - Release a test version of OBA Android
+
+**3. Is there any blocking issue?**
+- No blocking issues
+
+### Week 11 (Augsut 7 - August 13)
+**1. What do I have completed this week?**
+- Bug fixes
+- Started studying UI testing in conjunction with Google Maps. Espresso doesn't seem to be able to test maps interactions, so I started looking for alternatives and ways to make the tests. 
+
+**2. What am I going to achieve for next week?**
+- Bug fixes prior to releasing test version
+- UI testing
 
 **3. Is there any blocking issue?**
 - No blocking issues
