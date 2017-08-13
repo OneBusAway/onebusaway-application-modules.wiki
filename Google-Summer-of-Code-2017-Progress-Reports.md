@@ -210,7 +210,7 @@ Worked to fix some of the code review problems and suggestions
 **3. Is there any blocking issue?**
 - No blocking issues
 
-### Week 11 (Augsut 7 - August 13)
+### Week 11 (August 7 - August 13)
 **1. What do I have completed this week?**
 - Bug fixes
 - Started studying UI testing in conjunction with Google Maps. Espresso doesn't seem to be able to test maps interactions, so I started looking for alternatives and ways to make the tests. 
