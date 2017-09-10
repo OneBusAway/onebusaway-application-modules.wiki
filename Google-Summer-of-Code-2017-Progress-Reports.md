@@ -19,8 +19,8 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 |      | Second evaluation	|  | |
 | 10   | JUL 31 - AUGUST 4	| Support deep-linking to rent a specific bike  | DONE |
 | 11   | AUGUST 7 - 11	  	| Support deep-linking to rent a specific bike 	| DONE |
-| 12   | AUGUST 14 - 18	| Bug fixes & UI test automation 	| |
-| 13   | AUGUST 21 - 29	| Bug fixes & UI test automation 	| |
+| 12   | AUGUST 14 - 18	| Bug fixes & UI test automation 	| DONE |
+| 13   | AUGUST 21 - 29	| Bug fixes & UI test automation 	| DONE |
 |      | Final evaluation 	|  | |
 
 ## Meetings
@@ -33,8 +33,8 @@ See the [Project Description Page](https://github.com/OneBusAway/onebusaway-appl
 | JULY 6    |  | DONE |
 | JULY 20   |  | DONE |
 | AUGUST 3  |  | DONE |
-| AUGUST 17 |  | |
-| AUGUST 31 |  | |
+| AUGUST 17 |  | DONE |
+| AUGUST 31 |  | DONE |
 
 ## Weekly Reports
 
