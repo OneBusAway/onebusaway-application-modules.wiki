@@ -16,7 +16,8 @@ $ mvn clean install
 ```
 $ sudo mkdir /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp && sudo unzip onebusaway-transit-data-federation-webapp/target/onebusaway-transit-data-federation-webapp.war -d /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp
 ```
-* edit data-sources to reflect your data sources
+* Make sure you've added the `data-sources.xml` files to the webapps - see https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#configuring-onebusaway-transit-data-federation-webapp
+* edit `data-sources.xml` in `onebusaway-enterprise-acta-webapp` to reflect your data sources
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:context="http://www.springframework.org/schema/context" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation=" http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd">
