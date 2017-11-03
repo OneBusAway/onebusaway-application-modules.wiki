@@ -7,6 +7,7 @@ This page documents how to do a minimal deploy of the onebusaway-enterprise-acta
 // example commands to follow
 // this will be from onebusaway repo shortly -- still some issues to sort out
 $ git clone git@github.com:camsys/onebusaway-application-modules
+$ cd onebusaway-application-modules
 $ git checkout unified
 $ mvn clean install 
 ```
