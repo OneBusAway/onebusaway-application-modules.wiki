@@ -10,7 +10,7 @@ $ git clone git@github.com:camsys/onebusaway-application-modules
 $ git checkout unified
 $ mvn clean install 
 ```
-* Build a Transit Data Federated Bundle using the same version of onebusaway-transit-data-builder as onebusaway-enterprise-acta-webapp.  See instructions elsewhere on this wiki. 
+* Build a Transit Data Federated Bundle using the same version of onebusaway-transit-data-builder as onebusaway-enterprise-acta-webapp.  See https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle and https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide for details on building bundles. 
 * deploy onebusaway-transit-data-federation-webapp to tomcat
 ```
 $ sudo mkdir /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp && sudo unzip onebusaway-transit-data-federation-webapp/target/onebusaway-transit-data-federation-webapp.war -d /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp
