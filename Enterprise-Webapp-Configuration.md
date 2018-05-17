@@ -1,6 +1,10 @@
 This page documents how to do a minimal deploy of the onebusaway-enterprise-acta-webapp module introduced by [Pull 176](https://github.com/OneBusAway/onebusaway-application-modules/pull/176).  Consider it a preview of things to come!
 
-# Basic Steps
+# Docker
+
+Note that there is a [OneBusAway Docker](https://github.com/OneBusAway/onebusaway-docker) package if you want to start there!
+
+# Basic Steps to Build it Yourself
 
 * Build the project
 ``` 
@@ -14,7 +18,7 @@ $ mvn clean install
 ```
 $ sudo mkdir /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp && sudo unzip onebusaway-transit-data-federation-webapp/target/onebusaway-transit-data-federation-webapp.war -d /var/lib/tomcat6/webapps/onebusaway-transit-data-federation-webapp
 ```
-* Make sure you've added the `data-sources.xml` files to the webapps - see https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#configuring-onebusaway-transit-data-federation-webapp
+* Make sure you've added the `data-sources.xml` files to the webapps - see the [v1.x config guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#configuring-onebusaway-transit-data-federation-webapp) for the steps, and the data-sources.xml files in the [Docker repo](https://github.com/OneBusAway/onebusaway-docker/tree/master/config) for v2.0 examples.
 * edit `data-sources.xml` in `onebusaway-enterprise-acta-webapp` to reflect your data sources
 ```
 <?xml version="1.0" encoding="UTF-8"?>
