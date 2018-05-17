@@ -6,9 +6,7 @@ This page documents how to do a minimal deploy of the onebusaway-enterprise-acta
 ``` 
 // example commands to follow
 // this will be from onebusaway repo shortly -- still some issues to sort out
-$ git clone git@github.com:camsys/onebusaway-application-modules
-$ cd onebusaway-application-modules
-$ git checkout unified
+$ git clone git@github.com:OneBusAway/onebusaway-application-modules.git
 $ mvn clean install 
 ```
 * Build a Transit Data Federated Bundle using the same version of onebusaway-transit-data-builder as onebusaway-enterprise-acta-webapp.  See https://github.com/OneBusAway/onebusaway-application-modules/wiki/Developer-Guide#building-a-transit-data-bundle and https://github.com/OneBusAway/onebusaway-application-modules/wiki/Transit-Data-Bundle-Guide for details on building bundles. 
