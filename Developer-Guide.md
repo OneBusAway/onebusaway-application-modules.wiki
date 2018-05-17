@@ -2,6 +2,10 @@ This guide is designed to get you up and running with the OneBusAway application
 
 If you don't want to dig into the code, but just want to get a demo instance up quickly, checkout the [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Quickstart-Guide).
 
+***EDIT May 17, 2018***
+
+The below developer guide applied to v1.x of OneBusAway.  The master branch is now at `2.0.0-SNAPSHOT` (pre-release of v2), and you should look at an [early version of an updated Developer Guide for v2.0](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Enterprise-Webapp-Configuration) if you're trying to build the master branch.
+
 ## Getting the Source and Importing it into Eclipse
 
 This tutorial was tested using Eclipse IDE for Java EE Developers Juno (4.2) 64-bit and [Kepler Release 2 64 bit Window 7 64 bit](http://www.eclipse.org/downloads/) on Windows 7 64-bit with the most recent release version of all plugins as of early August 2012.
