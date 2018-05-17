@@ -1,4 +1,4 @@
-This page documents how to do a minimal deploy of the onebusaway-enterprise-acta-webapp module introduced by [Pull 176](https://github.com/OneBusAway/onebusaway-application-modules/pull/176).  Consider it a preview of things to come!
+This page documents how to do a minimal deploy of the onebusaway-enterprise-acta-webapp module introduced by [Pull 176](https://github.com/OneBusAway/onebusaway-application-modules/pull/176) for v2.0 of OBA.  Consider it a preview of things to come!
 
 # Docker
 
