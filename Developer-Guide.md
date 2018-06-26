@@ -41,7 +41,9 @@ At a minimum, you need a GTFS feed of static schedule data for your target trans
 
 If you're running from the command-line, you can quickly build a bundle with the following command:
 
-    org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain /path/to/your/GTFS.zip /path/to/your/transit_data_bundle
+    java -jar /path/to/onebusaway-transit-data-federation-builder.jar 
+org.onebusaway.transit_data_federation.bundle.FederatedTransitDataBundleCreatorMain 
+/path/to/your/GTFS.zip /path/to/your/transit_data_bundle
 
 ### or In Eclipse
 
