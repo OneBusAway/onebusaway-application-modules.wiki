@@ -1,4 +1,4 @@
-The OneBusAway (OBA) application suite makes it easy to integrate [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) data into a unified bundle that can power webapps, mobile apps through a REST API, SMS and phone interface, and large displays.  For more information on OBA features, see the [OBA application suite documentation] (https://github.com/OneBusAway/onebusaway-application-modules/wiki).
+The OneBusAway (OBA) application suite makes it easy to integrate [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime](https://developers.google.com/transit/gtfs-realtime/) data into a unified bundle that can power webapps, mobile apps through a REST API, SMS and phone interface, and large displays.  For more information on OBA features, see the [OBA application suite documentation](https://github.com/OneBusAway/onebusaway-application-modules/wiki).
 
 In this tutorial, we'll show you how you can be up and running in five minutes with your data and OBA without having to edit any code.
 
