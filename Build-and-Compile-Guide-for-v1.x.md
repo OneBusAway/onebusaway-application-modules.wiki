@@ -1,4 +1,4 @@
-This guide is designed to provide a comprehensive path for users who wish to build a OneBusAway binary from the version 1.x source files. This guide is primarily intended for developers who wish to make changes to the source code of their OBA installation. **If all you want to do is run OBA without any changes to the source code, please see the [Configuration and Deployment Guide for OBA v1.x](https://github.com/OneBusAway/onebusaway/wiki/Configuration-and-Deployment-Guide-for-OBA-v1.x) instead.**
+This guide is designed to provide a comprehensive path for users who wish to build a OneBusAway binary from the version 1.x source files. This guide is primarily intended for developers who wish to make changes to the source code of their OBA installation. **If all you want to do is run OBA without any changes to the source code, please see the [Configuration and Deployment Guide for v1.x](https://github.com/OneBusAway/onebusaway/wiki/Configuration-and-Deployment-Guide-for-v1.x) instead.**
 
 ***Build and Compile Guide Available for v2.x***
 
