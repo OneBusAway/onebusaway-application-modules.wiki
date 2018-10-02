@@ -2,6 +2,10 @@ The OneBusAway (OBA) application suite makes it easy to integrate [GTFS](https:/
 
 In this tutorial, we'll show you how you can be up and running in five minutes with your data and OBA without having to edit any code.
 
+***EDIT October 2, 2018***
+
+OneBusAway is in the middle of a big upgrade to the web interface from v1.x to v2.0.  The below QuickStart instructions are for version v1.x.  The QuickStart feature for v2.x (current master branch) is still under development.  However, if you'd like to get v2.0 up and running quickly, you might want to check out [this Docker image](https://github.com/OneBusAway/onebusaway-docker).
+
 ## Installing Java
 
 You must have Java installed to use OBA.  We recommend [Java SE JDK 1.7 (i.e., Java 7)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  
