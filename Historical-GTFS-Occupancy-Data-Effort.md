@@ -36,7 +36,7 @@ The OneBusAway mobile developer leads have been engaged in this effort and are w
 * suggest a level of aggregation
 * agree on csv format
 * agree on update interval
-* confirm City of Seattle can own this task over long term
+* confirm owner of this task over long term
 ## 2. Mapping of historical data to existing/current GTFS Trips
 * map above CSV to GTFS-ride
 * specify which GTFS-ride features will be supported
