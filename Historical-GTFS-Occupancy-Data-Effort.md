@@ -78,24 +78,71 @@ Merge Algorithm
 ```
 
 ## 3. Incorporation of data into existing systems
-* OBA API: provide additional parameter and response item to trips-for-route API.
+
+### OBA API
+
+Provide additional parameter and response item to trips-for-route API (also returned in any response that includes the `<tripDetails/>` element):
+
+**Request:** 
 ```
-Request:
 /api/where/trips-for-route/1_44.xml?key=<key>&includeEstimates=true 
-Response:
-  <tripEstimate>
-    <occupancy>{"full" | "seatsAvailable" | "standingAvailable"}</occupancy>
-  </tripEstimate>
 ```
-* Siri Element `EstimatedTimetableDelivery` is at the same level as `VehicleMonitoringDelivery` (since 1.2):
+**Response:** (both xml and json supported)
 ```
-Request:
+<tripId>1_12540399</tripId>
+<serviceDate>1271401200000</serviceDate>
+<frequency>...</frequency>
+<status>...</status>
+<schedule>...</schedule>
+<estimatedRealtime>
+  <stopOccupancies>
+    <tripStopOccupancy>
+      <stopId>1_18085</stopId>
+      <occupancy>{"full" | "seatsAvailable" | "standingAvailable"}</occupancy>
+    </tripStopOccupancy>
+    <tripStopOccupancy>...</tripStopOccupancy>
+  </stopOccupancies>
+</estimatedRealtime>
+```
+
+### SIIR API
+
+Siri Element `EstimatedTimetableDelivery` is analogous to `VehicleMonitoringDelivery` and supported since SIRI v1.2:
+
+**Request:**
+```
 /siri/estimated-timetable.json?key=<key>&OperatorRef=1&LineRef=4&StopRef=431
-Response:
-SiriServiceDeliveryGroup.EstimatedTimetableDelivery.EstimatedVersionFrameStructure.EstimatedVehicleJourney.EstimatedRealtimeInfoGroup.Monitored.Occupancy:  \{"full" | "seatsAvailable" | "standingAvailable" \}
+where any combination of OperatorRef, LineRef, and StopRef is allowed
 ```
-
-
+**Response:** (both xml and json supported)
+Occupancy:  \{"full" | "seatsAvailable" | "standingAvailable" \}
+```
+<Siri>
+  <ServiceDelivery>
+    <EstimatedTimetableDelivery version="1.3">
+      <ResponseTimestamp>2001-12-17T09:30:47-05:00</ResponseTimestamp>
+      <EstimatedJourneyVersionFrame>
+        <EstimatedVehicleJourney>
+          <LineRef>1_100224</LineRef>
+          <PublishedLineName>44</PublishedLineName>
+          <Monitored>true</Monitored>
+          <!-- we could optionally set this flag below to indicate it is not a strong prediction -->
+          <PredictionInaccurate>true</PredictionInaccurate><!-- Whether the prediction for the journey is considered to be of a useful accuracy or not. Default is false. -->
+          <!-- this field below is optional, we could omit it as to not contradict the stop level occupancy -->
+          <Occupancy>full</Occupancy> <!-- trip level occupancy -->
+          <EstimatedCalls>
+            <EstimatedCall>
+            <StopPointRef>1_18085</StopPointRef>
+            <Occupancy>full</Occupancy> <!-- stop level occupancy -->
+            </EstimatedCall>
+            <EstimatedCall>...</EstimatedCall>
+          <EstimatedCalls>
+        </EstimatedVehicleJourney>
+      </EstimatedJourneyVersionFrame>
+    </EstimatedTimetableDelivery>
+  </ServiceDelivery>
+</Siri>
+```
 
 ## 4. Display of Historical Data
 * TODO: discuss testing servers, integration needs, schedule
