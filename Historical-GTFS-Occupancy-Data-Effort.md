@@ -80,6 +80,8 @@ Merge Algorithm
 ## 3. Incorporation of data into existing systems
 * TODO: provide example OBA API
 * TODO: investigate SIRI offerings for this data and provide example API
+Element `EstimatedTimetableDelivery` is at the same level as `VehicleMonitoringDelivery` (since 1.3):
+SiriServiceDeliveryGroup.EstimatedTimetableDelivery.EstimatedVersionFrameStructure.EstimatedVehicleJourney.EstimatedRealtimeInfoGroup.Monitored.Occupancy:  \{"full" | "seatsAvailable" | "standingAvailable" \}
 
 ## 4. Display of Historical Data
 * TODO: discuss testing servers, integration needs, schedule
