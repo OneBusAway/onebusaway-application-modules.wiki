@@ -78,14 +78,24 @@ Merge Algorithm
 ```
 
 ## 3. Incorporation of data into existing systems
-* TODO: provide example OBA API
-* TODO: investigate SIRI offerings for this data and provide example API
-Element `EstimatedTimetableDelivery` is at the same level as `VehicleMonitoringDelivery` (since 1.3):
+* OBA API: provide additional parameter and response item to trips-for-route API.
 ```
+Request:
+/api/where/trips-for-route/1_44.xml?key=<key>&includeEstimates=true 
+Response:
+  <tripEstimate>
+    <occupancy>{"full" | "seatsAvailable" | "standingAvailable"}</occupancy>
+  </tripEstimate>
+```
+* Siri Element `EstimatedTimetableDelivery` is at the same level as `VehicleMonitoringDelivery` (since 1.2):
+```
+Request:
+/siri/estimated-timetable.json?key=<key>&OperatorRef=1&LineRef=4&StopRef=431
+Response:
 SiriServiceDeliveryGroup.EstimatedTimetableDelivery.EstimatedVersionFrameStructure.EstimatedVehicleJourney.EstimatedRealtimeInfoGroup.Monitored.Occupancy:  \{"full" | "seatsAvailable" | "standingAvailable" \}
 ```
-Per the current conventions it would require a new api call:
-/siri/estimated-timetable.json?key=<key>&OperatorRef=1&LineRef=4&StopRef=431
+
+
 
 ## 4. Display of Historical Data
 * TODO: discuss testing servers, integration needs, schedule
