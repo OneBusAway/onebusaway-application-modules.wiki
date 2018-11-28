@@ -81,6 +81,8 @@ Merge Algorithm
 
 ### OBA API
 
+**EDIT** - Draft for comment is in [this Google Doc](https://docs.google.com/document/d/1TzP8_cEY8DaaVc_pBUtDbhxMGVuJlZeYWjHJXxzJ_-0/edit?usp=sharing)
+
 Provide additional parameter and response item to trips-for-route API (also returned in any response that includes the `<tripDetails/>` element):
 
 **Request:** 
