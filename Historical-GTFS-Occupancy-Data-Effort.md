@@ -20,7 +20,7 @@ Discussions remains around the specifics of the data integration:
 * Read on
  
 ## 2. Mapping of historical data to existing/current GTFS Trips
-This task encompasses transformation of the data from "Analysis and Preparation" into a standard format, with GTFS-ride being proposed.  In doing so, the historical trips need to be mapped to the current trips such that the historical counts can be carrier over.
+This task encompasses transformation of the data from "Analysis and Preparation" into a standard format, with GTFS-ride being proposed.  In doing so, the historical trips need to be mapped to the current trips such that the historical counts can be carried over.
 
 ## 3. Incorporation of data into existing systems
 Several tasks need to occur here:
