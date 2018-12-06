@@ -70,7 +70,7 @@ Merge Algorithm
 * for a given CSV trip
 ** match to a service type
 ** find route of given trip
-** find closes start time to given trip
+** find closest start time to given trip
 *** verify same number of stops in CSV and target route
 *** verify stop lists are the same in CSV and target route
 ** assign CSV trip data to selected GTFS trip
