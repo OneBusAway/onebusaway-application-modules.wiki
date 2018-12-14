@@ -107,7 +107,7 @@ Provide additional parameter and response item to trips-for-route API (also retu
 </estimatedRealtime>
 ```
 
-### SIIR API
+### SIRI API
 
 Siri Element `EstimatedTimetableDelivery` is analogous to `VehicleMonitoringDelivery` and supported since SIRI v1.2:
 
