@@ -105,7 +105,7 @@ Consider the example:
 </bean>
 ~~~
 
-In this example, we define a GTFS bundle which points to a GTFS file through the path property. This GTFS is from King County Metro and includes data for King County Metro, Sound Transit, and City of Seattle. For [http://onebusaway.org](http://onebusaway.org/) we use the convention of mapping agencies to their APTA assigned id. In this case, thats 1 for King County Metro, 23 for City of Seattle, and 40 for Sound Transit. We map the agency ids in a two ways. First, we specify a default agency id of 1, which indicates that GTFS elements like stops and shapes that dont have an agency assignment by default will be mapped to an id of 1. We then additionally specify an agency id mapping for the agency ids specified in the feed.
+In this example, we define a GTFS bundle which points to a GTFS file through the path property. This GTFS is from King County Metro and includes data for King County Metro, Sound Transit, and City of Seattle. For [http://onebusaway.org](http://onebusaway.org/) we use the convention of mapping agencies to their APTA assigned id. In this case, thats 1 for King County Metro, 23 for City of Seattle, and 40 for Sound Transit. The value for `key` corresponds to the agency_id(s) found in the agency.txt file in the GTFS. We map the agency ids in a two ways. First, we specify a default agency id of 1, which indicates that GTFS elements like stops and shapes that dont have an agency assignment by default will be mapped to an id of 1. We then additionally specify an agency id mapping for the agency ids specified in the feed.
 
 ## Entity Replacement
 
