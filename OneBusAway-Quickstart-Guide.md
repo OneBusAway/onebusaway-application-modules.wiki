@@ -58,13 +58,13 @@ java -Xmx1G -server -jar onebusaway-quickstart-assembly.war
 To build the bundle, run the following:
 
 ~~~
-java -Xmx1G -server -jar onebusaway-quickstart-assembly.war -build path/to/gtfs.zip path/to/created-transit-bundle
+java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war -build path/to/gtfs.zip path/to/created-transit-bundle
 ~~~
 
 To run the application suite:
 
 ~~~
-java -jar onebusaway-quickstart-assembly-1.1.16.war \
+java -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war \
  -webapp \
  -gtfsRealtimeAlertsUrl=http://api.bart.gov/gtfsrt/alerts.aspx \
  -gtfsRealtimeTripUpdatesUrl=http://api.bart.gov/gtfsrt/tripupdate.aspx \
