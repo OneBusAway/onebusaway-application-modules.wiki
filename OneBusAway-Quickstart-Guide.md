@@ -50,7 +50,7 @@ We provide a simple wizard to help you configure and run the OneBusAway quick-st
 **NOTE:** You may need to run the OneBusAway quick-start GUI from the command-line if you want to pass additional options to java, like specifying more memory or server optimization:
 
 ~~~
-java -Xmx1G -server -jar onebusaway-quickstart-assembly.war 
+java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war
 ~~~
 
 ### Using the Command-Line
