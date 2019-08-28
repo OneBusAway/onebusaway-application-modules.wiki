@@ -12,7 +12,7 @@ The below QuickStart instructions are for version v1.x.  The QuickStart feature 
 
 ## Installing Java
 
-You must have Java installed to use OBA.  We recommend [Java SE JDK 1.7 (i.e., Java 7)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  
+You must have Java installed to use OBA.  We recommend [Java SE JDK 1.7 (i.e., Java 7) or higher](http://www.oracle.com/technetwork/java/javase/downloads/index.html).  
 
 (NOTE: OBA 1.1.13 and higher is compatible with both Java 6 and 7, while OBA 1.1.11 and earlier are only compatible with Java 6)
 
