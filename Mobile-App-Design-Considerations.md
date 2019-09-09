@@ -33,6 +33,16 @@ To be clear, the above keys should NOT be used in your own mobile app, these key
 
 See the [Multi-region page](https://github.com/OneBusAway/onebusaway/wiki/Multi-Region) once you've tested your OBA server with the OBA apps to see how you can be added as a new OneBusAway region.
 
+## Launching your own mobile apps with a OBA Server
+
+We strongly encourage you to use the main OneBusAway apps as part of the OneBusAway Multi-region configuration in your region - this allows everyone to easily benefit from investments made in these apps and immediately get bug fixes and new features when they are deployed.
+
+If you really need an app with your own brand and app store listing, check our the white-label/re-branding capabilities:
+* Android - See ["Rebranding OneBusAway Android for Your City"](https://github.com/OneBusAway/onebusaway-android/blob/master/REBRANDING.md) for instructions.
+* iOS - A white-label solution is in development. Reach out to us at iphone-app@onebusaway.org to get early access.
+
+Please DO NOT fork the codebase if at all possible - this creates long-term maintenance headaches for everyone and costs more to maintain that leveraging the white-label solutions.
+
 ## The Anatomy of OBA-related Transit APIs
 
 Like many open-source projects, OneBusAway is changing quickly.  Check out the [OBA RESTful API Roadmap] (https://github.com/OneBusAway/onebusaway-application-modules/wiki/RESTful-API-Roadmap) for a list of APIs that are currently supported in OneBusAway, as well as the plan for what APIs will be supported in the future.
