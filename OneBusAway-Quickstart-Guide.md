@@ -21,8 +21,8 @@ You must have Java installed to use OBA.  We recommend [Java SE JDK 1.7 (i.e., J
 ### Downloading the OneBusAway Quick-Start Java Application
 
 The first step is to download the latest OneBusAway Quick-Start Java Application.  Pick an application based on what features you are interested in:
-* The full webapp (includes the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) and the [web interfaces](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web)) - [onebusaway-quickstart-assembly-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=webapp&e=war&v=1.1.16)
-* The API-only webapp (no web user interface, just the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) - [onebusaway-quickstart-assembly-api-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=api-webapp&e=war&v=1.1.16)
+* The full webapp (includes the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html) and the [web interfaces](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Web)) - [onebusaway-quickstart-assembly-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=webapp&e=war&v=1.1.19)
+* The API-only webapp (no web user interface, just the [REST API](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)) - [onebusaway-quickstart-assembly-api-webapp.war](http://nexus.onebusaway.org/service/local/artifact/maven/content?r=public&g=org.onebusaway&a=onebusaway-quickstart-assembly&c=api-webapp&e=war&v=1.1.19)
 
 In our example, we'll use the API-only webapp.
 
@@ -50,7 +50,7 @@ We provide a simple wizard to help you configure and run the OneBusAway quick-st
 **NOTE:** You may need to run the OneBusAway quick-start GUI from the command-line if you want to pass additional options to java, like specifying more memory or server optimization:
 
 ~~~
-java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war
+java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.19-api-webapp.war
 ~~~
 
 ### Using the Command-Line
@@ -58,13 +58,13 @@ java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war
 To build the bundle, run the following:
 
 ~~~
-java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war -build path/to/gtfs.zip path/to/created-transit-bundle
+java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.19-api-webapp.war -build path/to/gtfs.zip path/to/created-transit-bundle
 ~~~
 
 To run the application suite:
 
 ~~~
-java -jar onebusaway-quickstart-assembly-1.1.16-api-webapp.war \
+java -jar onebusaway-quickstart-assembly-1.1.19-api-webapp.war \
  -webapp \
  -gtfsRealtimeAlertsUrl=http://api.bart.gov/gtfsrt/alerts.aspx \
  -gtfsRealtimeTripUpdatesUrl=http://api.bart.gov/gtfsrt/tripupdate.aspx \
@@ -76,7 +76,7 @@ This specifies that GTFS-realtime alerts and trip-updates should be pulled from 
 By default the server will start on port `8080`.  If you'd like to change this, you can use the `-port=XX` command line parameter, like:
 
 ~~~
-java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.16-api
+java -Xmx1G -server -jar onebusaway-quickstart-assembly-1.1.19-api
 -webapp.war -webapp bundle -port=80
 ~~~
 
