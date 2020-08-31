@@ -92,6 +92,8 @@ Here's the process we will use for an existing or new 3rd party app to become "m
 1. **The app developer should request an API key from the geographically-closest OBA server admin, or the server admin they are currently working with** - The OBA server admin will ensure that the app developer agrees to the OBA ["Terms of Service (TOS)"](http://www.onebusaway.org/p/OneBusAwayApiServiceTermsOfUse.action), and then will provide an UUID API key (e.g., a key generated using the "Generate a random key" function on the OBA Admin panel in the onebusaway-webapp).
 2. **The app developer will contact each regional OBA admin that they want to interface with** - Each regional OBA server admin will ensure that the the app developer agrees to the TOS for that particular OBA server instance, and any other regional guidelines.  The app developer will then provide each regional OBA admin with the original UUID key that was assigned to their app by the original geographically-closest OBA server admin, and each regional OBA server admin will add that UUID key to their OBA server instance.  Whether or not to add a new 3rd party app is left to the discretion of regional OBA admins.
 
+See the [Regions API](http://regions.onebusaway.org/regions-v3.json) response `otpContactEmail` field for contact info for each region.
+
 ## Troubleshooting
 
 Having problems?  Check out our [Troubleshooting page](https://github.com/OneBusAway/onebusaway/wiki/Troubleshooting) to see if we have a known solution.
