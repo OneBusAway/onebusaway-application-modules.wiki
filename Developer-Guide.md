@@ -2,13 +2,14 @@ This guide is designed to get you up and running with the OneBusAway application
 
 If you don't want to dig into the code, but just want to get a demo instance up quickly, checkout the [Quickstart Guide](https://github.com/OneBusAway/onebusaway-application-modules/wiki/OneBusAway-Quickstart-Guide).
 
-***EDIT May 17, 2018***
+***EDIT October 13, 2021***
 
-OneBusAway is in the middle of a big upgrade to the web interface from v1.x to v2.0:
-* v1 example - [Puget Sound](http://pugetsound.onebusaway.org)
-* v2 example - [WMATA in Washington, D.C.](http://buseta.wmata.com/) and [HART in Tampa, FL](https://tampa.onebusaway.org/)
+OneBusAway has upgraded to v2.0:
+* v2 examples - [Puget Sound](http://pugetsound.onebusaway.org), [WMATA in Washington, D.C.](http://buseta.wmata.com/) and [HART in Tampa, FL](https://tampa.onebusaway.org/)
 
-The below developer guide applied to v1.x of OneBusAway.  The master branch is now at `2.0.0-SNAPSHOT` (pre-release of v2), and you should look at an [early version of an updated Developer Guide for v2.0](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Enterprise-Webapp-Configuration) if you're trying to build the master branch.
+The below developer guide applied to v1.x of OneBusAway, which is now outdated.  
+
+The master branch is now at v2, and you should look at an [early version of an updated Developer Guide for v2.0](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Enterprise-Webapp-Configuration) if you're trying to build the master branch.
 
 ## Getting the Source and Importing it into Eclipse
 
