@@ -7,7 +7,9 @@ In this tutorial, we'll show you how you can be up and running in five minutes w
 OneBusAway has upgraded to v2.0.
 * v2 website examples - [Puget Sound](http://pugetsound.onebusaway.org), [WMATA in Washington, D.C.](http://buseta.wmata.com/) and [HART in Tampa, FL](https://tampa.onebusaway.org/)
 
-The below QuickStart instructions are for version v1.x, which is outdated.  The QuickStart feature for v2.x (current master branch) is still under development.  However, if you'd like to get v2.0 up and running quickly, you might want to check out [this Docker image](https://github.com/OneBusAway/onebusaway-docker).
+The below QuickStart instructions are for version v1.x, which is outdated.  Components like the web interface in v1 may not work. 
+
+The QuickStart feature for v2.x (current master branch) is still under development.  However, if you'd like to get v2.0 up and running quickly, you might want to check out [this Docker image](https://github.com/OneBusAway/onebusaway-docker).
 
 ## Installing Java
 
