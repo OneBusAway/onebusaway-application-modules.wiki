@@ -7,7 +7,7 @@ If you don't want to dig into the code, but just want to get a demo instance up 
 OneBusAway has upgraded to v2.0:
 * v2 examples - [Puget Sound](http://pugetsound.onebusaway.org), [WMATA in Washington, D.C.](http://buseta.wmata.com/) and [HART in Tampa, FL](https://tampa.onebusaway.org/)
 
-The below developer guide applied to v1.x of OneBusAway, which is now outdated.  
+The below developer guide applied to v1.x of OneBusAway, which is now outdated. Components like the web interface may not work.
 
 The master branch is now at v2, and you should look at an [early version of an updated Developer Guide for v2.0](https://github.com/OneBusAway/onebusaway-application-modules/wiki/Enterprise-Webapp-Configuration) if you're trying to build the master branch.
 
