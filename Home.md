@@ -64,8 +64,8 @@ cd ../conf
 sed -i ''  's!port="8080"!port="9999"!g;s!port="8005"!port="8115"' server.xml
 sed -i '' 's!</Context>!<Parameter name="file.bundle.bucketName" value="/var/lib/oba/bundles/builder" override="false" /><Parameter name="admin.instanceId" value="localhost" override="false" /><Parameter name="admin.port" value="9999" override="false" /><Parameter name="admin.context" value="api" override="false" /></Context>!' context.xml
 # linux
-sed -i server.xml -e 's!port="8080"!port="9999"!g;s!port="8005"!port="8115"'
-sed -i server.xml 's!</Context>!<Parameter name="file.bundle.bucketName" value="/var/lib/oba/bundles/builder" override="false" /><Parameter name="admin.instanceId" value="localhost" override="false" /><Parameter name="admin.port" value="9999" override="false" /><Parameter name="admin.context" value="api" override="false" /></Context>!'
+sed -i server.xml -e 's!port="8080"!port="9999"!g;s!port="8005"!port="8115"!g'
+sed -i context.xml 's!</Context>!<Parameter name="file.bundle.bucketName" value="/var/lib/oba/bundles/builder" override="false" /><Parameter name="admin.instanceId" value="localhost" override="false" /><Parameter name="admin.port" value="9999" override="false" /><Parameter name="admin.context" value="api" override="false" /></Context>!'
 
 # add mail support
 cd ../lib
