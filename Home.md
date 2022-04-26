@@ -11,7 +11,7 @@ v2.1 is intended for java11 on a Unix/Linux or mac platform.  As preconditions t
 * a recent git version
 * mvn 3.5.4
 * java 1.11.x
-* mysql 5.8
+* mysql 5.7
 
 
 In a bash terminal:
