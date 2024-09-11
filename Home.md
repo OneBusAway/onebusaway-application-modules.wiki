@@ -2,8 +2,9 @@ Welcome to OneBusAway!
 
 OneBusAway Application modules are a suite of modules that assist in providing Customer Information Systems (CIS) features for fixed route Service.  As an open source project it pairs nicely with [TheTransitClock](https://github.com/theTransitClock/transitime/) and [OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) to bring transit features to your agency.
 
+# This guide is out of date
 
-
+Please note that this guide IS OUT OF DATE. Check out our [Development instructions with Docker](https://github.com/OneBusAway/onebusaway-application-modules?tab=readme-ov-file#development-instructions-with-docker) for an easier way to get started with OneBusAway.
 
 ## Building OneBusAway Application Modules
 
