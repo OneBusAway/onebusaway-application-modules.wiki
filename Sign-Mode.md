@@ -1,6 +1,6 @@
 OneBusAway provides a mode optimized for showing real-time arrival information on large public screens, allowing quick and cheap information displays.
 
-![Large TV display in a store showing OneBusAway real-time arrival info](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/features/Sign.jpeg)
+![Large TV display in a store showing OneBusAway real-time arrival info](https://i.imgur.com/fm0lkCV.png)
 
 *Photo by Atomic Taco*
 
