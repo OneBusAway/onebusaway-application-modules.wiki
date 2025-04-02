@@ -2,7 +2,7 @@ OneBusAway provides a mode optimized for showing real-time arrival information o
 
 ![Large TV display in a store showing OneBusAway real-time arrival info](https://i.imgur.com/fm0lkCV.png)
 
-*Photo by Atomic Taco*
+*Photo by mattschwartz91*
 
 ### v1
 
